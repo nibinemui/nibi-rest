@@ -1,0 +1,96 @@
+[
+  {
+    "title": "Playtest V1.8",
+    "date": "6 Dec 2026",
+    "notes": [
+      "Accounts: Play > Account. Set a password, then sign in on any PC with your trainer name (or number) and your password. Your save always comes from the server.",
+      "Playing at a friend's? Sign in on their PC; \"Accounts on this PC\" lets you switch between you and them with Play as. No password yet? Get a code on your own PC, or ask the staff for one.",
+      "Done at a friend's? Account > Leave this PC hands their game back to them and signs your account out of that PC.",
+      "Your PCs: Account shows every PC your account plays on and when it was last used. Lost one? Sign out all other PCs.",
+      "No password yet? The game reminds you once to set one, so you're never stuck on one PC.",
+      "Updates install by themselves now: when a new build is out, the launcher downloads it and starts again (this one still needs the Update now click).",
+      "Launcher themes: Settings > Theme. C-Gear pink, Reshiram flame, Zekrom volt, Kyurem ice, Victini gold, Snivy leaf or Genesect violet.",
+      "Battle and trade requests: the trainer you ask now sees \"<you> wants to trade with you! Will you trade?\" with the Yes/No, and you see \"Waiting for <them> to answer...\" until they do.",
+      "If the game freezes or crashes, Report a problem now tells the staff exactly where the game stopped, so it can be fixed faster.",
+      "Patch notes are on the website too: unovaonline.nibi.rest/patch-notes.html"
+    ]
+  },
+  {
+    "title": "Playtest V1.7",
+    "date": "4 Dec 2026",
+    "notes": [
+      "Wonder Trade: TRADE > Wonder Trade, tap Start, then deposit any Pokemon on the GTS. It's swapped with another trainer's Wonder Trade; open the GTS again to collect your surprise.",
+      "Gifts: a friend's profile has a Gift button. Send them Castelia Coins (up to 500 a day) or an item from your bag.",
+      "Community goals: MISSIONS > Together shows the server's goal (like catching 1,000 Pokemon together). Everyone who helps enough gets the reward when it's reached.",
+      "Titles: on your Trainer Card's Awards, tap an award you've earned to show it above your name tag (tap it again to take it off).",
+      "F12 saves a picture of both screens to the \"screenshots\" folder.",
+      "Fixed: getting off the bike no longer shows your own trainer for a moment before your look comes back.",
+      "The small letters on the C-Gear are easier to read: M, N, W and G no longer look like other letters."
+    ]
+  },
+  {
+    "title": "Playtest V1.6",
+    "date": "4 Dec 2026",
+    "notes": [
+      "Emotes: tap EMOTE on the C-Gear home and pick one (!, ?, a heart, a note, ..., a star, Hi!, gg). It shows over your head for everyone on your map.",
+      "Gift codes: TRADE > Gift Code. Type a code from the staff (Discord, events) to get coins, items or a look. Each code works once per player.",
+      "Daily bonus streak: the first time you play each day gives Castelia Coins, more for each day in a row (10, 15, 20... up to 40).",
+      "Friends map: SOCIAL > Friends > Map shows where your online friends are in Unova. Tap one for their profile.",
+      "Fixed: after a battle you no longer show up as your own trainer for a moment before your look comes back.",
+      "The C-Gear got a round of fixes: the Online page shows news again, profile buttons no longer sit on top of Back, Trade History fits, number pads have Cancel, leaderboards go past the top 8, the Items board tells you before Buy when you can't afford something, and more."
+    ]
+  },
+  {
+    "title": "Playtest V1.5",
+    "date": "2 Dec 2026",
+    "notes": [
+      "Fixed: after a door or a map change you no longer show up as your own trainer for a few seconds before your look comes back. Your look is on from the moment the new area appears."
+    ]
+  },
+  {
+    "title": "Playtest V1.4",
+    "date": "1 Dec 2026",
+    "notes": [
+      "Report a problem: a button on the C-Gear (the ? page and the ONLINE page), in the F1 window, and in the launcher before you start. Say what happened; your game's log and a picture of both screens go straight to the staff. After a crash, open the launcher and use \"Had a problem last time? Report it\": it sends the log from that time.",
+      "Playtest Founders: everyone who plays during the playtest gets the \"Playtest Founder\" award on their Trainer Card and an exclusive look. Thank you for testing!"
+    ]
+  },
+  {
+    "title": "Playtest V1.3",
+    "date": "29 Nov 2026",
+    "notes": [
+      "Your look shows on your own character again. It was hidden while we fixed the crash on map changes; that crash is fixed. After a door or a map change you appear as your own trainer for a moment before your look comes back."
+    ]
+  },
+  {
+    "title": "Playtest V1.2",
+    "date": "29 Nov 2026",
+    "notes": [
+      "Fixed: the game could freeze when another player invited you to trade or battle just as a sign or text box was closing. Invites now wait until you've had nothing open for a moment, and for a few seconds after you enter a new area.",
+      "Fixed: looks could make your character walk faster and faster, and could crash the game on a map change. Other players' characters and staff NPCs had the same hidden problem; it's gone for all of them.",
+      "Looks that aren't a plain walking trainer (the cyclists, the motorbike, and a few looks with broken walking frames) are retired. If you had one, your Castelia Coins are refunded, you look like your own trainer again, and you can pick a new look in the C-Gear (Trade > Items > Looks).",
+      "If the staff change your save while you're playing (a gift, a fix), the game now asks you to close it and start it again, instead of your next save writing over their change.",
+      "Every time you play, the game now keeps its own log in the \"logs\" folder (unova-log-<date>-<time>.log). If something goes wrong, send us the one from when it happened. Old logs are kept, so reopening the game first is fine.",
+      "The launcher has a Patch notes tab (you're reading it)."
+    ]
+  },
+  {
+    "title": "Playtest V1.1",
+    "date": "29 Nov 2026",
+    "notes": [
+      "Fixed: tapping the first row of some C-Gear lists sent a guild invite.",
+      "Your look is no longer shown on your own screen for now: it could crash the game on a map change. Other players still see it.",
+      "Mystery Gift: Wonder Cards meant only for Black or only for White are now received.",
+      "Fixed: a brand-new game could be flagged by anti-cheat when it got its first trainer."
+    ]
+  },
+  {
+    "title": "Playtest V1",
+    "date": "29 Nov 2026",
+    "notes": [
+      "The first playtest build: see other players around Unova, chat, battle and trade, and use the C-Gear as your online menu.",
+      "Saves are kept on the server, and the game saves quietly if your connection drops.",
+      "Shiny starters, gifts and Day Care eggs follow the server's shiny rates; everyone online hears about a shiny catch."
+    ]
+  }
+]
