@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d141c">
+<meta name="description" content="What's new in Unova Online: the patch notes of every update.">
+<title>Patch notes — Unova Online</title>
+<link rel="canonical" href="https://unovaonline.nibi.rest/patch-notes.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Unova Online">
+<meta property="og:title" content="Unova Online — Patch notes">
+<meta property="og:description" content="What's new in Unova Online: the patch notes of every update.">
+<meta property="og:image" content="https://unovaonline.nibi.rest/images/og-card.png">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ---- Tokens: Unova at night. Deep blue and charcoal, C-Gear teal, amber and red accents. */
+:root{
+  --bg:#0d141c; --bg-2:#111b25; --panel:#18232f; --panel-2:#1e2c39; --line:#2d4150; --line-soft:rgba(220,240,250,.12);
+  --text:#edf3f6; --muted:#a8b8c2; --dim:#7b8d98;
+  --teal:#2fc4d8; --teal-deep:#17617b; --amber:#f0b44a; --red:#e84a55; --blue:#3f8fd8; --purple:#a978e8; --green:#46c98a;
+  --head:'Barlow Condensed',Impact,sans-serif; --body:Inter,system-ui,sans-serif;
+  --cut:polygon(9px 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%,0 9px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+h1,h2,h3{font-family:var(--head);text-transform:uppercase;line-height:.94;margin:0}
+section{padding:96px 0;scroll-margin-top:74px}
+.kicker{font-size:10px;color:var(--amber);font-weight:900;letter-spacing:.22em;text-transform:uppercase;margin-bottom:14px}
+.title{font-size:clamp(42px,6vw,67px);margin-bottom:17px}
+.lead{color:var(--muted);font-size:15px;line-height:1.8;max-width:600px}
+.eyebrow{color:var(--teal);font-size:10px;font-weight:900;letter-spacing:.23em;text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.eyebrow:before{content:"";width:34px;height:2px;background:var(--teal)}
+
+/* ---- Buttons */
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:16px 21px;font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;clip-path:var(--cut);transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red)}
+.btn-red:hover{background:#f05d67}
+.btn-outline{border:1px solid #ffffff66}
+
+/* ---- DS screenshot frame: a dark bezel with a teal edge, like the C-Gear's rings */
+.screen{position:relative;background:#070b10;border:1px solid var(--line);box-shadow:0 0 0 1px #000,0 18px 50px #0009,0 0 40px #2fc4d812;overflow:hidden}
+.screen img{width:100%;height:auto}
+.screen figcaption{position:absolute;left:12px;bottom:12px;padding:7px 10px;background:#0b1219e6;border-left:3px solid var(--teal);font:700 12px var(--head);letter-spacing:.14em;text-transform:uppercase}
+
+/* ---- Header */
+.topline{height:5px;background:linear-gradient(90deg,#16181c 0 50%,#f2f2f2 50%)}
+header{position:sticky;top:0;z-index:9;background:rgba(13,20,28,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line-soft)}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;font:900 23px var(--head);letter-spacing:.09em}
+.brand img{width:34px;height:34px}
+.brand span{color:var(--teal)}
+nav{display:flex;gap:27px;align-items:center;font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#c5cfd5}
+nav a:hover{color:#fff}
+nav .cta{background:var(--red);padding:13px 18px;clip-path:var(--cut);color:#fff}
+.menu{display:none;background:none;border:0;color:#fff;font-size:25px;cursor:pointer}
+
+/* ---- Hero */
+.hero{position:relative;overflow:hidden;padding:0;background:radial-gradient(ellipse at 78% 45%,#17617b55,transparent 42%),linear-gradient(118deg,#0f1720 0%,#152938 60%,#0f2c3b 100%)}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#d9f4ff09 1px,transparent 1px),linear-gradient(90deg,#d9f4ff09 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(90deg,#000,transparent 70%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1fr minmax(0,520px);gap:56px;align-items:center;min-height:640px;padding:70px 0 90px}
+h1{font-size:clamp(62px,9vw,112px);margin:25px 0 20px;letter-spacing:.01em}
+h1 .outline{color:transparent;-webkit-text-stroke:1.5px #d8e9ee}
+h1 .red{color:var(--red)}
+.hero p{max-width:520px;color:#c0ccd3;line-height:1.85;font-size:15px}
+.hero .screen{transform:rotate(1.5deg)}
+.hero .screen:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 2px #2fc4d855;pointer-events:none}
+
+.ticker{padding:13px 0;background:var(--amber);color:#17202a;font:900 13px var(--head);letter-spacing:.17em;white-space:nowrap;overflow:hidden}
+.ticker b{color:var(--red);padding:0 22px;font-size:18px}
+
+/* ---- The world */
+#world{background:var(--bg-2)}
+.two{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.facts{margin:26px 0 0;padding:0;list-style:none}
+.facts li{display:flex;gap:14px;align-items:baseline;border-top:1px solid var(--line-soft);padding:13px 0;color:var(--muted);font-size:14px;line-height:1.6}
+.facts strong{font:800 18px var(--head);text-transform:uppercase;color:var(--text);min-width:92px;letter-spacing:.04em}
+
+/* ---- Feature cards */
+.features{background:#141e29}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:44px}
+.card{position:relative;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);overflow:hidden;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:#3f6274}
+.card .art{position:relative;aspect-ratio:520/192;background:#070b10;border-bottom:3px solid var(--accent,var(--teal))}
+.card .art img{width:100%;height:100%;object-fit:cover}
+.card .number{position:absolute;z-index:1;top:10px;left:10px;padding:6px 9px;background:#0b1219e6;font:800 12px var(--head);letter-spacing:.15em;color:#d8edf0}
+.card .body{padding:20px 22px 24px}
+.card h3{font-size:28px;margin-bottom:10px}
+.card p{font-size:13px;color:var(--muted);line-height:1.75;margin:0}
+.card.social{--accent:var(--blue)}.card.trade{--accent:var(--green)}.card.battle{--accent:var(--purple)}
+.card.missions{--accent:var(--amber)}.card.looks{--accent:var(--red)}.card.connect{--accent:var(--teal)}
+.card.cards{--accent:#f2d24b}.card.join{--accent:#4fd6b4}
+
+/* ---- C-Gear */
+.cgear{background:var(--bg);overflow:hidden}
+.geargrid{display:grid;grid-template-columns:minmax(0,440px) 1fr;gap:65px;align-items:center}
+.cgear .screen{border-radius:6px}
+.gear-copy h2{font-size:clamp(42px,5vw,62px);margin-bottom:17px}
+.gear-copy p{color:var(--muted);font-size:15px;line-height:1.8}
+.gear-list{margin-top:25px}
+.gear-item{display:flex;gap:14px;align-items:center;border-top:1px solid var(--line-soft);padding:14px 0}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;box-shadow:0 0 12px currentColor}
+.gear-item strong{font:800 19px var(--head);text-transform:uppercase}
+.gear-item small{display:block;color:var(--muted);font-size:12px;margin-top:3px}
+
+
+/* ---- Field notes */
+.news{background:#141e29}
+.newsgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:40px}
+.note{display:grid;grid-template-columns:150px 1fr;background:var(--panel);border:1px solid var(--line)}
+.note .badge{display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#17617b,#0f1c27 70%);border-right:1px solid var(--line)}
+.note .badge img{width:96px;height:96px}
+.note-copy{padding:24px}
+.tag{font-size:10px;color:var(--amber);font-weight:900;letter-spacing:.2em}
+.note-copy h3{font-size:28px;margin:11px 0}
+.note-copy p{color:var(--muted);font-size:13px;line-height:1.75;margin:0}
+
+/* ---- FAQ */
+.faq{background:var(--bg-2)}
+.faqgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+.faqlist{border-top:1px solid var(--line)}
+.faqlist details{border-bottom:1px solid var(--line)}
+.faqlist summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:19px 2px;font:800 21px var(--head);text-transform:uppercase;letter-spacing:.03em}
+.faqlist summary::-webkit-details-marker{display:none}
+.faqlist summary:after{content:"+";flex:none;width:28px;height:28px;display:grid;place-items:center;border:1px solid var(--line);color:var(--teal);font:700 18px var(--body);transition:transform .2s}
+.faqlist details[open] summary:after{transform:rotate(45deg);border-color:var(--teal)}
+.faqlist summary:hover{color:#fff}
+.faqlist summary:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.faqlist details p{margin:0 0 20px;color:var(--muted);font-size:14px;line-height:1.8;max-width:640px}
+.faqlist a,.faq .lead a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+
+/* ---- Community */
+.community{text-align:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#16475a 0%,#101a24 58%,#0d141c 100%)}
+.community:before{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:650px;height:650px;border:1px solid #79d5e51b;border-radius:50%;box-shadow:0 0 0 50px #79d5e508,0 0 0 110px #79d5e505}
+.community .wrap{position:relative}
+.community h2{font-size:clamp(46px,7vw,82px);margin:18px auto;max-width:800px}
+.community p{color:var(--muted);max-width:520px;margin:auto;line-height:1.85;font-size:15px}
+.community .actions,.community .eyebrow{justify-content:center}
+
+/* ---- Footer */
+footer{padding:28px 0;background:#090e14;border-top:1px solid var(--line-soft);color:#83919a;font-size:11px}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.foot strong{font:800 18px var(--head);color:#fff;letter-spacing:.1em}
+.foot strong span{color:var(--teal)}
+.disclaimer{max-width:560px;text-align:right;line-height:1.7}
+
+/* ---- Small screens */
+@media(max-width:900px){
+  nav{display:none;position:absolute;top:74px;left:0;right:0;background:#0f1922;padding:22px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line-soft)}
+  nav.open{display:flex}
+  .menu{display:block}
+  .hero-grid,.two,.geargrid,.faqgrid{grid-template-columns:1fr;gap:38px}
+  .hero-grid{min-height:0;padding:60px 0 70px}
+  .hero .screen{transform:none;max-width:520px}
+  .cgear .screen{max-width:440px}
+  .newsgrid{grid-template-columns:1fr}
+  section{padding:72px 0}
+}
+@media(max-width:560px){
+  .wrap{width:calc(100% - 32px)}
+  h1{font-size:60px}
+  .cards{grid-template-columns:1fr}
+  .note{grid-template-columns:1fr}
+  .note .badge{padding:18px;border-right:0;border-bottom:1px solid var(--line)}
+  .facts li{flex-direction:column;gap:2px}
+  .foot{align-items:flex-start;flex-direction:column}
+  .disclaimer{text-align:left}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.card{transition:none}}
+</style>
+<style>
+/* ---- Tokens: Unova at night. Deep blue and charcoal, C-Gear teal, amber and red accents. */
+:root{
+  --bg:#0d141c; --bg-2:#111b25; --panel:#18232f; --panel-2:#1e2c39; --line:#2d4150; --line-soft:rgba(220,240,250,.12);
+  --text:#edf3f6; --muted:#a8b8c2; --dim:#7b8d98;
+  --teal:#2fc4d8; --teal-deep:#17617b; --amber:#f0b44a; --red:#e84a55; --blue:#3f8fd8; --purple:#a978e8; --green:#46c98a;
+  --head:'Barlow Condensed',Impact,sans-serif; --body:Inter,system-ui,sans-serif;
+  --cut:polygon(9px 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%,0 9px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+h1,h2,h3{font-family:var(--head);text-transform:uppercase;line-height:.94;margin:0}
+section{padding:96px 0;scroll-margin-top:74px}
+.kicker{font-size:10px;color:var(--amber);font-weight:900;letter-spacing:.22em;text-transform:uppercase;margin-bottom:14px}
+.title{font-size:clamp(42px,6vw,67px);margin-bottom:17px}
+.lead{color:var(--muted);font-size:15px;line-height:1.8;max-width:600px}
+.eyebrow{color:var(--teal);font-size:10px;font-weight:900;letter-spacing:.23em;text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.eyebrow:before{content:"";width:34px;height:2px;background:var(--teal)}
+
+/* ---- Buttons */
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:16px 21px;font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;clip-path:var(--cut);transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red)}
+.btn-red:hover{background:#f05d67}
+.btn-outline{border:1px solid #ffffff66}
+
+/* ---- DS screenshot frame: a dark bezel with a teal edge, like the C-Gear's rings */
+.screen{position:relative;background:#070b10;border:1px solid var(--line);box-shadow:0 0 0 1px #000,0 18px 50px #0009,0 0 40px #2fc4d812;overflow:hidden}
+.screen img{width:100%;height:auto}
+.screen figcaption{position:absolute;left:12px;bottom:12px;padding:7px 10px;background:#0b1219e6;border-left:3px solid var(--teal);font:700 12px var(--head);letter-spacing:.14em;text-transform:uppercase}
+
+/* ---- Header */
+.topline{height:5px;background:linear-gradient(90deg,#16181c 0 50%,#f2f2f2 50%)}
+header{position:sticky;top:0;z-index:9;background:rgba(13,20,28,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line-soft)}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;font:900 23px var(--head);letter-spacing:.09em}
+.brand img{width:34px;height:34px}
+.brand span{color:var(--teal)}
+nav{display:flex;gap:27px;align-items:center;font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#c5cfd5}
+nav a:hover{color:#fff}
+nav .cta{background:var(--red);padding:13px 18px;clip-path:var(--cut);color:#fff}
+.menu{display:none;background:none;border:0;color:#fff;font-size:25px;cursor:pointer}
+
+/* ---- Hero */
+.hero{position:relative;overflow:hidden;padding:0;background:radial-gradient(ellipse at 78% 45%,#17617b55,transparent 42%),linear-gradient(118deg,#0f1720 0%,#152938 60%,#0f2c3b 100%)}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#d9f4ff09 1px,transparent 1px),linear-gradient(90deg,#d9f4ff09 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(90deg,#000,transparent 70%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1fr minmax(0,520px);gap:56px;align-items:center;min-height:640px;padding:70px 0 90px}
+h1{font-size:clamp(62px,9vw,112px);margin:25px 0 20px;letter-spacing:.01em}
+h1 .outline{color:transparent;-webkit-text-stroke:1.5px #d8e9ee}
+h1 .red{color:var(--red)}
+.hero p{max-width:520px;color:#c0ccd3;line-height:1.85;font-size:15px}
+.hero .screen{transform:rotate(1.5deg)}
+.hero .screen:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 2px #2fc4d855;pointer-events:none}
+
+.ticker{padding:13px 0;background:var(--amber);color:#17202a;font:900 13px var(--head);letter-spacing:.17em;white-space:nowrap;overflow:hidden}
+.ticker b{color:var(--red);padding:0 22px;font-size:18px}
+
+/* ---- The world */
+#world{background:var(--bg-2)}
+.two{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.facts{margin:26px 0 0;padding:0;list-style:none}
+.facts li{display:flex;gap:14px;align-items:baseline;border-top:1px solid var(--line-soft);padding:13px 0;color:var(--muted);font-size:14px;line-height:1.6}
+.facts strong{font:800 18px var(--head);text-transform:uppercase;color:var(--text);min-width:92px;letter-spacing:.04em}
+
+/* ---- Feature cards */
+.features{background:#141e29}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:44px}
+.card{position:relative;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);overflow:hidden;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:#3f6274}
+.card .art{position:relative;aspect-ratio:520/192;background:#070b10;border-bottom:3px solid var(--accent,var(--teal))}
+.card .art img{width:100%;height:100%;object-fit:cover}
+.card .number{position:absolute;z-index:1;top:10px;left:10px;padding:6px 9px;background:#0b1219e6;font:800 12px var(--head);letter-spacing:.15em;color:#d8edf0}
+.card .body{padding:20px 22px 24px}
+.card h3{font-size:28px;margin-bottom:10px}
+.card p{font-size:13px;color:var(--muted);line-height:1.75;margin:0}
+.card.social{--accent:var(--blue)}.card.trade{--accent:var(--green)}.card.battle{--accent:var(--purple)}
+.card.missions{--accent:var(--amber)}.card.looks{--accent:var(--red)}.card.connect{--accent:var(--teal)}
+.card.cards{--accent:#f2d24b}.card.join{--accent:#4fd6b4}
+
+/* ---- C-Gear */
+.cgear{background:var(--bg);overflow:hidden}
+.geargrid{display:grid;grid-template-columns:minmax(0,440px) 1fr;gap:65px;align-items:center}
+.cgear .screen{border-radius:6px}
+.gear-copy h2{font-size:clamp(42px,5vw,62px);margin-bottom:17px}
+.gear-copy p{color:var(--muted);font-size:15px;line-height:1.8}
+.gear-list{margin-top:25px}
+.gear-item{display:flex;gap:14px;align-items:center;border-top:1px solid var(--line-soft);padding:14px 0}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;box-shadow:0 0 12px currentColor}
+.gear-item strong{font:800 19px var(--head);text-transform:uppercase}
+.gear-item small{display:block;color:var(--muted);font-size:12px;margin-top:3px}
+
+
+/* ---- Field notes */
+.news{background:#141e29}
+.newsgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:40px}
+.note{display:grid;grid-template-columns:150px 1fr;background:var(--panel);border:1px solid var(--line)}
+.note .badge{display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#17617b,#0f1c27 70%);border-right:1px solid var(--line)}
+.note .badge img{width:96px;height:96px}
+.note-copy{padding:24px}
+.tag{font-size:10px;color:var(--amber);font-weight:900;letter-spacing:.2em}
+.note-copy h3{font-size:28px;margin:11px 0}
+.note-copy p{color:var(--muted);font-size:13px;line-height:1.75;margin:0}
+
+/* ---- FAQ */
+.faq{background:var(--bg-2)}
+.faqgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+.faqlist{border-top:1px solid var(--line)}
+.faqlist details{border-bottom:1px solid var(--line)}
+.faqlist summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:19px 2px;font:800 21px var(--head);text-transform:uppercase;letter-spacing:.03em}
+.faqlist summary::-webkit-details-marker{display:none}
+.faqlist summary:after{content:"+";flex:none;width:28px;height:28px;display:grid;place-items:center;border:1px solid var(--line);color:var(--teal);font:700 18px var(--body);transition:transform .2s}
+.faqlist details[open] summary:after{transform:rotate(45deg);border-color:var(--teal)}
+.faqlist summary:hover{color:#fff}
+.faqlist summary:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.faqlist details p{margin:0 0 20px;color:var(--muted);font-size:14px;line-height:1.8;max-width:640px}
+.faqlist a,.faq .lead a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+
+/* ---- Community */
+.community{text-align:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#16475a 0%,#101a24 58%,#0d141c 100%)}
+.community:before{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:650px;height:650px;border:1px solid #79d5e51b;border-radius:50%;box-shadow:0 0 0 50px #79d5e508,0 0 0 110px #79d5e505}
+.community .wrap{position:relative}
+.community h2{font-size:clamp(46px,7vw,82px);margin:18px auto;max-width:800px}
+.community p{color:var(--muted);max-width:520px;margin:auto;line-height:1.85;font-size:15px}
+.community .actions,.community .eyebrow{justify-content:center}
+
+/* ---- Footer */
+footer{padding:28px 0;background:#090e14;border-top:1px solid var(--line-soft);color:#83919a;font-size:11px}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.foot strong{font:800 18px var(--head);color:#fff;letter-spacing:.1em}
+.foot strong span{color:var(--teal)}
+.disclaimer{max-width:560px;text-align:right;line-height:1.7}
+
+/* ---- Small screens */
+@media(max-width:900px){
+  nav{display:none;position:absolute;top:74px;left:0;right:0;background:#0f1922;padding:22px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line-soft)}
+  nav.open{display:flex}
+  .menu{display:block}
+  .hero-grid,.two,.geargrid,.faqgrid{grid-template-columns:1fr;gap:38px}
+  .hero-grid{min-height:0;padding:60px 0 70px}
+  .hero .screen{transform:none;max-width:520px}
+  .cgear .screen{max-width:440px}
+  .newsgrid{grid-template-columns:1fr}
+  section{padding:72px 0}
+}
+@media(max-width:560px){
+  .wrap{width:calc(100% - 32px)}
+  h1{font-size:60px}
+  .cards{grid-template-columns:1fr}
+  .note{grid-template-columns:1fr}
+  .note .badge{padding:18px;border-right:0;border-bottom:1px solid var(--line)}
+  .facts li{flex-direction:column;gap:2px}
+  .foot{align-items:flex-start;flex-direction:column}
+  .disclaimer{text-align:left}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.card{transition:none}}
+</style>
+<style>
+.notes-page { padding: 56px 0 80px; }
+.notes-page h1 { font-family: "Barlow Condensed", sans-serif; font-weight: 900; font-size: clamp(42px, 7vw, 72px); line-height: .95; margin: 8px 0 14px; text-transform: uppercase; }
+.notes-page .lead { color: #9fb0c0; max-width: 640px; margin-bottom: 36px; }
+.release { border: 1px solid rgba(255,255,255,.09); border-radius: 14px; background: rgba(255,255,255,.025); padding: 22px 26px; margin-bottom: 18px; }
+.release:first-of-type { border-color: rgba(232,72,72,.55); }
+.release-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
+.release h2 { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 28px; margin: 0; letter-spacing: .5px; }
+.release .date { color: #8494a4; font-size: 14px; }
+.release .new { font-size: 12px; font-weight: 700; color: #fff; background: #e84848; border-radius: 99px; padding: 2px 10px; margin-left: 10px; vertical-align: middle; }
+.release ul { margin: 0; padding-left: 20px; }
+.release li { margin: 7px 0; color: #d6dde4; line-height: 1.55; }
+.notes-empty { color: #8494a4; }
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="./"><img src="images/unova-online-logo.png" alt="" width="34" height="34">UNOVA <span>ONLINE</span></a>
+    <button class="menu" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav id="nav">
+      <a href="./#world">The world</a>
+      <a href="./#features">Features</a>
+      <a href="./#cgear">C-Gear</a>
+      <a href="./#faq">FAQ</a>
+      <a href="patch-notes.html" aria-current="page">Patch notes</a>
+      <a class="cta" href="https://discord.gg/c7cvrsWD9a" target="_blank" rel="noopener">Join the Discord ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="notes-page">
+  <div class="wrap">
+    <div class="eyebrow">What's new</div>
+    <h1>Patch notes</h1>
+    <p class="lead">Every Unova Online update, newest first. The game's launcher shows these too, under News &gt; Patch notes.</p>
+    <div id="notes"><p class="notes-empty">Loading…</p></div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <strong>UNOVA <span>ONLINE</span></strong>
+    <div class="disclaimer">A fan-made project for Pokémon Black and White. Screenshots are from Unova Online running the original games. Not affiliated with or endorsed by Nintendo, The Pokémon Company, Creatures or GAME FREAK. Pokémon and related names are trademarks of their respective owners.</div>
+  </div>
+</footer>
+<script>
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+// the notes: patch-notes.json, the same file the launcher shows (copied here at each release)
+const box=document.getElementById('notes');
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
+fetch('patch-notes.json',{cache:'no-cache'}).then(r=>r.json()).then(list=>{
+  box.textContent='';
+  if(!Array.isArray(list)||!list.length){box.append(el('p','notes-empty','No patch notes yet.'));return}
+  list.forEach((n,i)=>{
+    const card=el('article','release');
+    const head=el('div','release-head');
+    const h=el('h2',null,n.title||'Update');
+    if(i===0)h.append(el('span','new','Latest'));
+    head.append(h,el('span','date',n.date||''));
+    const ul=el('ul');
+    (n.notes||[]).forEach(t=>ul.append(el('li',null,t)));
+    card.append(head,ul);
+    box.append(card);
+  });
+}).catch(()=>{box.textContent='';box.append(el('p','notes-empty','The patch notes could not be loaded. Try again in a moment.'))});
+</script>
+</body>
+</html>

@@ -4,3 +4,5 @@
   X-Frame-Options: DENY
 /images/*
   Cache-Control: public, max-age=86400
+/patch-notes.json
+  Cache-Control: public, max-age=300
