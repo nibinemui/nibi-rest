@@ -184,6 +184,17 @@ footer{padding:28px 0;background:#090e14;border-top:1px solid var(--line-soft);c
   .disclaimer{text-align:left}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.card{transition:none}}
+/* live server status (functions/api/status.js), the hero clip, How to join */
+.live { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; font-size: 14px; color: #b9c6d2; }
+.live[hidden] { display: none; }
+.live .dot { width: 9px; height: 9px; border-radius: 50%; background: #48d888; box-shadow: 0 0 0 4px rgba(72,216,136,.18); }
+.live.maint .dot { background: #f8c840; box-shadow: 0 0 0 4px rgba(248,200,64,.18); }
+.screen video { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+.steps { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); counter-reset: step; }
+.steps li { border: 1px solid rgba(255,255,255,.09); border-radius: 14px; padding: 20px 22px; background: rgba(255,255,255,.025); counter-increment: step; }
+.steps li::before { content: counter(step); display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: #e84848; color: #fff; font-weight: 800; margin-bottom: 12px; }
+.steps strong { display: block; font-size: 17px; margin-bottom: 6px; }
+.steps p { margin: 0; color: #9fb0c0; line-height: 1.55; }
 </style>
 </head>
 <body>
@@ -196,6 +207,7 @@ footer{padding:28px 0;background:#090e14;border-top:1px solid var(--line-soft);c
       <a href="#world">The world</a>
       <a href="#features">Features</a>
       <a href="#cgear">C-Gear</a>
+      <a href="#join">How to join</a>
       <a href="#faq">FAQ</a>
       <a href="patch-notes.html">Patch notes</a>
       <a class="cta" href="https://discord.gg/c7cvrsWD9a" target="_blank" rel="noopener">Join the Discord ↗</a>
@@ -214,10 +226,11 @@ footer{padding:28px 0;background:#090e14;border-top:1px solid var(--line-soft);c
         <a class="btn btn-red" href="https://discord.gg/c7cvrsWD9a" target="_blank" rel="noopener">Join the Discord ↗</a>
         <a class="btn btn-outline" href="#features">See what's inside ＋</a>
       </div>
+      <div class="live" id="live" hidden><span class="dot"></span><span id="live-text"></span></div>
     </div>
     <figure class="screen" style="margin:0">
-      <img src="images/accumula-trainers.png?v=2" width="768" height="576" alt="A crowd of trainers in different looks in Accumula Town, each with their name shown above them">
-      <figcaption>Accumula Town · trainers online</figcaption>
+      <video src="images/striaton-clip.mp4" poster="images/striaton-clip-poster.png" width="768" height="576" autoplay muted loop playsinline aria-label="Three trainers with name tags walking around Striaton City, one sending a heart emote"></video>
+      <figcaption>Striaton City · trainers online</figcaption>
     </figure>
   </div>
 </section>
@@ -234,6 +247,8 @@ footer{padding:28px 0;background:#090e14;border-top:1px solid var(--line-soft);c
         <li><strong>Together</strong>Black and White players share one world.</li>
         <li><strong>Copies</strong>Unova is split into copies of up to 20 trainers each. Switch any time from the C-Gear, or join a friend in theirs.</li>
         <li><strong>Fresh start</strong>Every new account begins a brand-new adventure.</li>
+        <li><strong>Any PC</strong>Your save lives on the server: set a password and sign in wherever you are.</li>
+        <li><strong>Your soundtrack</strong>Drop your own music in and it plays in place of the game's.</li>
       </ul>
     </div>
     <figure class="screen" style="margin:0">
@@ -277,6 +292,14 @@ footer{padding:28px 0;background:#090e14;border-top:1px solid var(--line-soft);c
         <div class="art"><span class="number">Trainer cards</span><img src="images/trainer-card.png" width="1560" height="576" alt="A C-Gear trainer card with eight badges, Pokédex and play time, next to the Awards list" loading="lazy"></div>
         <div class="body"><h3>Show what you've done</h3><p>Every trainer has a card with badges, Pokédex, play time, battles, trades and shinies, and 18 awards to earn. Tap any player to see theirs.</p></div>
       </article>
+      <article class="card tower">
+        <div class="art"><span class="number">Battle Tower</span><img src="images/battle-tower.png" width="1560" height="576" alt="A Battle Tower challenger in Striaton City announcing set 1, battle 1 of 7, and the battle starting against Battle Girl Tia" loading="lazy"></div>
+        <div class="body"><h3>Climb the Battle Tower</h3><p>Six trainers and a boss a set, from Cheren and the Gym Leaders to Alder and Cynthia, each set tougher. How long can your streak last?</p></div>
+      </article>
+      <article class="card versions">
+        <div class="art"><span class="number">Black and White</span><img src="images/title-screens.png" width="1560" height="576" alt="The Unova Online title screens of Pokémon Black, with Reshiram, and Pokémon White, with Zekrom" loading="lazy"></div>
+        <div class="body"><h3>Both versions, one world</h3><p>Play Black or White: everyone shares the same Unova, trades across versions and battles each other.</p></div>
+      </article>
       <article class="card join">
         <div class="art"><span class="number">Join friend</span><img src="images/join-friend.png" width="1560" height="576" alt="A friend's C-Gear profile with the Join button, and the player arriving next to that friend in their copy of Unova" loading="lazy"></div>
         <div class="body"><h3>Join your friends</h3><p>Friend in another copy of Unova? Tap Join on their profile. You warp out and land on the same spot in their copy, right in the game.</p></div>
@@ -319,6 +342,19 @@ footer{padding:28px 0;background:#090e14;border-top:1px solid var(--line-soft);c
         <div class="note-copy"><div class="tag">UPDATE / NOVEMBER 2026</div><h3>Trainer cards and Join friend</h3><p>Every trainer now has a card with badges, Pokédex and 18 awards to earn. Tap Join on a friend's profile to warp into their copy of Unova. The C-Gear got a new look, too.</p></div>
       </article>
     </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="kicker">Come along</div>
+    <h2 class="title">How to join.</h2>
+    <p class="lead">Unova Online is in a private playtest right now. Here's how to get in.</p>
+    <ol class="steps">
+      <li><strong>Join the Discord</strong><p>Say hi in the <a href="https://discord.gg/c7cvrsWD9a" target="_blank" rel="noopener">Unova Online Discord</a>. Playtest news and invites go out there.</p></li>
+      <li><strong>Get an invite</strong><p>Playtesters get the Unova Online download from the team. It updates itself after that.</p></li>
+      <li><strong>Bring your game</strong><p>Pick your own dump of Pokémon Black or White, choose a name and a look, and start: everyone begins a new adventure together.</p></li>
+    </ol>
   </div>
 </section>
 
@@ -390,6 +426,13 @@ footer{padding:28px 0;background:#090e14;border-top:1px solid var(--line-soft);c
   </div>
 </footer>
 <script>
+fetch('/api/status',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(s=>{
+  if(!s||!s.up)return;
+  const box=document.getElementById('live'),txt=document.getElementById('live-text');
+  if(s.maintenance){box.classList.add('maint');txt.textContent='Down for maintenance';}
+  else txt.textContent=`Online · ${s.online} trainer${s.online===1?'':'s'} playing`;
+  box.hidden=false;
+}).catch(()=>{});
 const menu=document.getElementById('menu'),nav=document.getElementById('nav');
 menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
