@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d141c">
+<meta name="description" content="New to Unova Online? How to get in, set up your account, use the C-Gear, meet other trainers and get help.">
+<title>New player guide — Unova Online</title>
+<link rel="canonical" href="https://unovaonline.nibi.rest/guide.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Unova Online">
+<meta property="og:url" content="https://unovaonline.nibi.rest/guide.html">
+<meta property="og:title" content="Unova Online — New player guide">
+<meta property="og:description" content="How to get in, set up your account, use the C-Gear, meet other trainers and get help.">
+<meta property="og:image" content="https://unovaonline.nibi.rest/images/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Same tokens and header/footer as index.html */
+:root{
+  --bg:#0d141c; --bg-2:#111b25; --panel:#18232f; --line:#2d4150; --line-soft:rgba(220,240,250,.12);
+  --text:#edf3f6; --muted:#a8b8c2; --dim:#7b8d98;
+  --teal:#2fc4d8; --amber:#f0b44a; --red:#e84a55; --blue:#3f8fd8; --purple:#a978e8; --green:#46c98a;
+  --head:'Barlow Condensed',Impact,sans-serif; --body:Inter,system-ui,sans-serif;
+  --cut:polygon(9px 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%,0 9px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+h1,h2,h3{font-family:var(--head);text-transform:uppercase;line-height:.94;margin:0}
+.kicker{font-size:10px;color:var(--amber);font-weight:900;letter-spacing:.22em;text-transform:uppercase;margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:16px 21px;font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;clip-path:var(--cut);transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red)}
+.btn-red:hover{background:#f05d67}
+
+.topline{height:5px;background:linear-gradient(90deg,#16181c 0 50%,#f2f2f2 50%)}
+header{position:sticky;top:0;z-index:9;background:rgba(13,20,28,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line-soft)}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;font:900 23px var(--head);letter-spacing:.09em}
+.brand img{width:34px;height:34px}
+.brand span{color:var(--teal)}
+nav{display:flex;gap:27px;align-items:center;font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#c5cfd5}
+nav a:hover,nav a[aria-current]{color:#fff}
+nav .cta{background:var(--red);padding:13px 18px;clip-path:var(--cut);color:#fff}
+.menu{display:none;background:none;border:0;color:#fff;font-size:25px;cursor:pointer}
+
+/* ---- Page top */
+.intro{position:relative;overflow:hidden;padding:76px 0 56px;background:radial-gradient(ellipse at 80% 30%,#17617b55,transparent 45%),linear-gradient(118deg,#0f1720 0%,#152938 60%,#0f2c3b 100%)}
+.intro:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#d9f4ff09 1px,transparent 1px),linear-gradient(90deg,#d9f4ff09 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(90deg,#000,transparent 70%)}
+.intro .wrap{position:relative}
+.intro h1{font-size:clamp(52px,8vw,96px);margin:0 0 18px}
+.intro h1 span{color:var(--red)}
+.intro p{max-width:600px;color:#c0ccd3;line-height:1.8;font-size:15px;margin:0}
+.toc{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 0;padding:0;list-style:none;counter-reset:toc}
+.toc a{display:flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid var(--line);background:#0b1219b3;font:800 15px var(--head);letter-spacing:.08em;text-transform:uppercase;counter-increment:toc;transition:border-color .2s}
+.toc a:before{content:counter(toc);display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--red);font:800 12px var(--body)}
+.toc a:hover{border-color:var(--teal)}
+
+/* ---- Steps */
+.step{padding:72px 0;scroll-margin-top:74px;border-top:1px solid var(--line-soft)}
+.step:nth-of-type(even){background:var(--bg-2)}
+.grid{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center}
+.grid.text-only{grid-template-columns:minmax(0,760px)}
+.step h2{font-size:clamp(38px,5vw,56px);margin-bottom:18px}
+.step h2 b{color:var(--red);font-weight:inherit;margin-right:10px}
+.step p,.step li{color:var(--muted);font-size:15px;line-height:1.75}
+.step p{margin:0 0 14px}
+.step ul{margin:0 0 14px;padding-left:20px}
+.step li{margin-bottom:6px}
+.step strong{color:var(--text)}
+.step a.link{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+kbd{display:inline-block;padding:1px 7px;border:1px solid var(--line);border-bottom-width:3px;border-radius:4px;background:var(--panel);color:var(--text);font:700 12px var(--body)}
+.note{margin-top:18px;padding:14px 16px;border-left:3px solid var(--amber);background:#f0b44a12;color:#dfe7eb;font-size:14px;line-height:1.7}
+.figs{display:grid;gap:16px}
+.screen{position:relative;margin:0;background:#070b10;border:1px solid var(--line);box-shadow:0 0 0 1px #000,0 18px 50px #0009,0 0 40px #2fc4d812;overflow:hidden}
+.screen img{width:100%;height:auto;image-rendering:pixelated}
+.screen.app img{image-rendering:auto}
+.screen figcaption{padding:8px 12px;background:#0b1219;border-top:1px solid var(--line);border-left:3px solid var(--teal);font:700 12px var(--head);letter-spacing:.14em;text-transform:uppercase;color:#c5cfd5}
+
+.help{text-align:center;padding:80px 0;background:radial-gradient(ellipse at 50% 0%,#16475a 0%,#101a24 58%,#0d141c 100%)}
+.help h2{font-size:clamp(40px,6vw,64px);margin-bottom:14px}
+.help p{color:var(--muted);max-width:520px;margin:0 auto 26px;line-height:1.8}
+
+footer{padding:28px 0;background:#090e14;border-top:1px solid var(--line-soft);color:#83919a;font-size:11px}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.foot strong{font:800 18px var(--head);color:#fff;letter-spacing:.1em}
+.foot strong span{color:var(--teal)}
+.disclaimer{max-width:560px;text-align:right;line-height:1.7}
+
+@media(max-width:900px){
+  nav{display:none;position:absolute;top:74px;left:0;right:0;background:#0f1922;padding:22px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line-soft)}
+  nav.open{display:flex}
+  .menu{display:block}
+  .grid{grid-template-columns:1fr;gap:32px}
+  .step{padding:56px 0}
+}
+@media(max-width:560px){
+  .wrap{width:calc(100% - 32px)}
+  .foot{align-items:flex-start;flex-direction:column}
+  .disclaimer{text-align:left}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="./"><img src="images/unova-online-logo.png" alt="" width="34" height="34">UNOVA <span>ONLINE</span></a>
+    <button class="menu" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav id="nav">
+      <a href="./#world">The world</a>
+      <a href="./#features">Features</a>
+      <a href="./#cgear">C-Gear</a>
+      <a href="guide.html" aria-current="page">Guide</a>
+      <a href="./#faq">FAQ</a>
+      <a href="patch-notes.html">Patch notes</a>
+      <a class="cta" href="https://discord.gg/c7cvrsWD9a" target="_blank" rel="noopener">Join the Discord ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="intro">
+  <div class="wrap">
+    <div class="kicker">New player guide</div>
+    <h1>Your first day<br>in <span>Unova.</span></h1>
+    <p>Everything you need to get going, in five short steps. Anything else, ask in the Discord.</p>
+    <ul class="toc">
+      <li><a href="#getting-in">Getting in</a></li>
+      <li><a href="#first-start">First start</a></li>
+      <li><a href="#c-gear">The C-Gear</a></li>
+      <li><a href="#players">Meeting players</a></li>
+      <li><a href="#problems">Problems</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="step" id="getting-in">
+  <div class="wrap grid text-only">
+    <div>
+      <h2><b>1</b>Getting in</h2>
+      <p>Unova Online is in a <strong>private playtest</strong>. Join the <a class="link" href="https://discord.gg/c7cvrsWD9a" target="_blank" rel="noopener">Discord</a> and ask for an invite: playtesters get the download from the team, and it updates itself after that.</p>
+      <p>You also need <strong>your own Pokémon Black or White</strong> (US or European). Copy ("dump") the game from a cartridge you own, using a DS, DSi or 3DS that can run homebrew, and you get a <kbd>.nds</kbd> file.</p>
+      <p>Start Unova Online and the launcher asks for three things: <strong>your game</strong> (pick that .nds file), <strong>your name</strong> (up to 12 letters, shown above your head) and <strong>your look</strong>.</p>
+      <div class="note"><strong>We never share the game.</strong> Nothing from Pokémon comes with Unova Online, and we can't send you a copy or help you find one. Please don't ask for one in the Discord.</div>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="first-start">
+  <div class="wrap grid">
+    <div>
+      <h2><b>2</b>First start</h2>
+      <p>Press <strong>Start</strong>. Your account is made the first time you play, with a brand-new adventure. Every save goes to the server, so your progress follows your account.</p>
+      <p><strong>Set a password.</strong> On the launcher's Play page, open <strong>Account · play on another PC</strong> and save a password (6 characters or more). Do it early: it's how you get back in if your PC breaks.</p>
+      <p><strong>Playing on another PC?</strong> On that PC, open Account and either:</p>
+      <ul>
+        <li><strong>Sign in</strong> with your trainer name (or trainer number) and password, or</li>
+        <li><strong>Have a code?</strong> Press <em>Get a code</em> on your usual PC and type it in within 10 minutes. Staff can make you one too.</li>
+      </ul>
+      <p>Your save comes from the server when you press Start. "Your PCs" lists everywhere you've played, and <em>Sign out all other PCs</em> is there for one you've lost.</p>
+    </div>
+    <figure class="screen app">
+      <img src="images/guide-account.png" width="908" height="568" alt="The launcher's Account page: set a password, your PCs, sign in on this PC, and the Have a code? box" loading="lazy">
+      <figcaption>Launcher · Account</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="step" id="c-gear">
+  <div class="wrap grid">
+    <div>
+      <h2><b>3</b>The C-Gear</h2>
+      <p>The touch screen is your Unova Online home. Tap with the mouse; press <kbd>T</kbd> to chat with everyone online, <kbd>Enter</kbd> to send.</p>
+      <ul>
+        <li><strong>Social</strong>: friends, player search, messages, party, guild and the copies of Unova. Open a friend's profile and tap <strong>Join</strong> to warp to them.</li>
+        <li><strong>Trade</strong>: the GTS, the <strong>Items</strong> board (swap items for Castelia Coins, plus the Poké Mart and the <strong>Looks</strong> shop), Direct Trade and Wonder Trade.</li>
+        <li><strong>Battle</strong>: ranked and casual matches, battle codes for friends, records.</li>
+        <li><strong>Missions</strong>: daily and weekly goals that pay Castelia Coins.</li>
+        <li><strong>Trainer card</strong>: Social › Trainer Profile › Card. Badges, Pokédex, play time and awards.</li>
+        <li><strong>Online</strong> and the news line: server status, notices and events.</li>
+      </ul>
+    </div>
+    <figure class="screen">
+      <img src="images/guide-cgear.png" width="1560" height="576" alt="The C-Gear home screen with Social, Battle, Trade, Missions, Online and Emote, and the Social page listing Friends, Player Search, Trainer Profile, Messages, Party, Guild and Instances" loading="lazy">
+      <figcaption>C-Gear home · Social</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="step" id="players">
+  <div class="wrap grid">
+    <div>
+      <h2><b>4</b>Meeting players</h2>
+      <p><strong>Walk up to a trainer and press A</strong> to battle or trade right there: Single, Double, Triple or Rotation. You can also challenge or trade with anyone from their C-Gear profile.</p>
+      <p><strong>GTS</strong>: the game's own Global Trade System, opened from C-Gear › Trade. Deposit a Pokémon and say what you want back.</p>
+      <p><strong>Wonder Trade</strong>: tap Start, deposit any Pokémon on the GTS, and get a surprise from another trainer.</p>
+      <p><strong>Battle Tower</strong>: in Castelia City, go to the south end of Narrow Street and walk up into the dumpster (the sign on the green one says so). Inside, talk to the challenger: six trainers and a boss each set, and coins for every win.</p>
+    </div>
+    <div class="figs">
+      <figure class="screen">
+        <img src="images/guide-wonder.png" width="1560" height="576" alt="The C-Gear Trade page listing GTS, GTS Negotiations, Items, Direct Trade, Trade History, Wonder Trade and Gift Code, and the Wonder Trade page with its Start button" loading="lazy">
+        <figcaption>C-Gear Trade · Wonder Trade</figcaption>
+      </figure>
+      <figure class="screen">
+        <img src="images/guide-tower.png" width="1560" height="576" alt="Castelia's Narrow Street at night with the sign Unova Online Battle Tower by the dumpster, and the Battle Tower room inside with its challenger" loading="lazy">
+        <figcaption>Narrow Street · Battle Tower</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="problems">
+  <div class="wrap grid">
+    <div>
+      <h2><b>5</b>Problems?</h2>
+      <p>Something broke, froze or looks wrong? Tell us from inside the game:</p>
+      <ul>
+        <li>On the C-Gear, tap <strong>?</strong> (or <strong>Online</strong>) and then <strong>Report a problem</strong>, or</li>
+        <li>press <kbd>F1</kbd> and choose <strong>Report a problem</strong>.</li>
+      </ul>
+      <p>Say what happened and what you were doing. Your game's log and a picture of both screens go with it, to the staff only.</p>
+      <p>Stuck, locked out, or just have a question? Ask in the <a class="link" href="https://discord.gg/c7cvrsWD9a" target="_blank" rel="noopener">Discord</a>.</p>
+    </div>
+    <figure class="screen">
+      <img src="images/guide-report.png" width="1560" height="576" alt="The C-Gear Help and Online pages, each with a Report a problem button" loading="lazy">
+      <figcaption>Help · Online · Report a problem</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="help">
+  <div class="wrap">
+    <div class="kicker">See you out there</div>
+    <h2>Questions? Ask away.</h2>
+    <p>Playtest news, invites and help are all in the Discord.</p>
+    <a class="btn btn-red" href="https://discord.gg/c7cvrsWD9a" target="_blank" rel="noopener">Join the Discord ↗</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <strong>UNOVA <span>ONLINE</span></strong>
+    <div class="disclaimer">A fan-made project for Pokémon Black and White. Screenshots are from Unova Online running the original games. Not affiliated with or endorsed by Nintendo, The Pokémon Company, Creatures or GAME FREAK. Pokémon and related names are trademarks of their respective owners.</div>
+  </div>
+</footer>
+<script>
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
+</script>
+</body>
+</html>
