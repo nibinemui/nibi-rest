@@ -1,5 +1,23 @@
 [
   {
+    "title": "Playtest V1.9",
+    "date": "9 Dec 2026",
+    "notes": [
+      "Battle Tower: it's behind the dumpster at the end of Castelia City's Narrow Street (yes, really). Walk up into it and you come out of an elevator, face to face with your challenger. The elevator takes you back. Six trainers and a boss a set (Cheren, the Gym Leaders, the Elite Four, Alder, Cynthia...), each set tougher, with their teams around your strongest Pokemon's level.",
+      "Your streak only ends when you lose: rest and heal between battles if you like. Every win pays Castelia Coins, bosses pay more, and more each set.",
+      "Battle Tower seasons: C-Gear BATTLE > Battle Tower shows the season's board, your place, the prizes and the days left, plus past seasons' winners. Top places win coins, items, looks and titles.",
+      "Ranked battles: C-Gear BATTLE > Ranked puts you in a queue and matches you with someone near your rating. Singles, Doubles, Triples and Rotation each have their own ladder, with the game's own rating-battle rules (level 50, one of each Pokemon and item, no legendaries).",
+      "Climb the badge tiers from Trio to Legend after 5 placement games; a format's top 10 become Champions. Seasons last a month and pay coins, items, a look and a title for your best tier. Leaving a ranked battle counts as a loss. Battles you start in the overworld stay casual.",
+      "Events: the new EVENTS page on the C-Gear and the launcher show what's coming up: swarms, boss trainers, coin bonuses, gifts and more.",
+      "Your own music: the launcher has a Music page. Every game track is listed by name (Castelia City, Wild battle, Gym Leader battle...). Choose a file or drop one on a track, play it to check, or remove it. Changes apply straight away, even mid-game.",
+      "Forgot your password or lost your PC? Add an email on the Account page, then \"Forgot password? Lost your PC?\" mails you a code to get back in.",
+      "Name tags come back straight after a link battle.",
+      "New to Unova Online? There's a short guide on the website: unovaonline.nibi.rest/guide.html",
+      "For staff: the Battle Tower's trainers and bosses can be changed on the panel (Battle tower page): each boss's team, moves and lines, the regular trainers, their team size and a fixed level. Tower seasons are planned on its Seasons tab.",
+      "For staff: Community > Event calendar plans events ahead (swarms, wild Pokemon, boss NPCs, coin bonuses, news, gift codes, Mystery Gifts, tower seasons); they start and end by themselves and can repeat weekly. Activity > Ranked has the ladders, disputes, match history and ranked bans."
+    ]
+  },
+  {
     "title": "Playtest V1.8",
     "date": "6 Dec 2026",
     "notes": [
