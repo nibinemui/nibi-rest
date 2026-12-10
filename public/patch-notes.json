@@ -1,5 +1,20 @@
 [
   {
+    "title": "Playtest V1.10",
+    "date": "9 Dec 2026",
+    "notes": [
+      "It's Unova Online all the way through now: the window, the menus and the empty screen before you pick your game (now in the game's own font).",
+      "Your own music fades in and out with the game's, with no blip of the game's track before yours starts. Battle songs pick up where they left off (a battle, a heal, then the next battle); an area's song starts from the beginning when you arrive.",
+      "Music page: \"Use default\" on any track brings the game's own music back, and \"Reset all to default\" at the top clears them all.",
+      "Some places have their own song now, starting with the top of the Celestial Tower. Somebody might be up there, looking at the stars.",
+      "Characters placed by staff can give you presents, handed over just like the game's own characters do (\"You obtained...!\").",
+      "What these characters say is split into even text boxes: no more box with just a word or two on it.",
+      "For staff: the C-Gear STAFF page has a \"No events\" switch (no cutscenes, step triggers or trainers spotting you), and a Celestial Tower (top) teleport. Talking to someone right after a staff teleport no longer crashes the game.",
+      "For staff: NPCs on the panel can give up to 3 items once per player, with a different line afterwards.",
+      "For staff: the staff panel has a cleaner new layout, and the Discord bot posts staff alerts (including the server's own health alerts) to the staff channel."
+    ]
+  },
+  {
     "title": "Playtest V1.9",
     "date": "9 Dec 2026",
     "notes": [
