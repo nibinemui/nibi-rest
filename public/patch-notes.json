@@ -1,5 +1,18 @@
 [
   {
+    "title": "Playtest V1.11",
+    "date": "10 Dec 2026",
+    "notes": [
+      "Swarms can now cover several places at once. The news, the C-Gear EVENTS page and the launcher say where they are (\"Where: Route 1 and Route 2.\").",
+      "When you battle someone wearing a custom look, you now see their own battle picture (only if that look has one)."
+    ],
+    "fixes": [
+      "Your look stays on through cutscenes, Pokémon Center healing, saving and field moves like Surf, with no flicker back to the game's own trainer.",
+      "Trades: the \"Trade ... in return for ...?\" screen shows both Pokémon from the front again, like the real game (the other player's used to show from behind).",
+      "The server no longer freezes for a few seconds (dropping everyone) while it checks a save for copied Pokémon."
+    ]
+  },
+  {
     "title": "Playtest V1.10",
     "date": "9 Dec 2026",
     "notes": [
