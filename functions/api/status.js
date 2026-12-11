@@ -1,5 +1,5 @@
 // GET /api/status: is the Unova Online server up, and how many trainers play (the home page's "Online"
-// line). A Cloudflare Pages Function: it asks the game server what the launcher asks ({"t":"status"},
+// line, and status.html). A Cloudflare Pages Function: it asks the game server what the launcher asks ({"t":"status"},
 // framed "<byte length> <json>") over TCP, and answers only the public numbers, cached 30 seconds.
 import { connect } from 'cloudflare:sockets';
 
@@ -57,7 +57,11 @@ export async function onRequestGet(context) {
   let body;
   try {
     const s = await askServer();
-    body = { up: s.t === 'status', online: Number(s.online) || 0, max: Number(s.max) || null, maintenance: !!s.maintenance };
+    const text = (v, max) => (typeof v === 'string' ? v.slice(0, max) : '');
+    body = { up: s.t === 'status', online: Number(s.online) || 0, max: Number(s.max) || null, maintenance: !!s.maintenance,
+      // status.html: the maintenance words, the server's message of the day, the build players are offered
+      ...(s.maintenance ? { notice: text(s.maintenance, 300) } : {}), ...(s.motd ? { motd: text(s.motd, 300) } : {}),
+      ...(s.latest ? { latest: text(s.latest, 60) } : {}), serverTime: Number(s.serverTime) || null };
   } catch {
     body = { up: false };
   }
