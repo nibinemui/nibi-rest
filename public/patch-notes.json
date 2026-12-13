@@ -1,5 +1,30 @@
 [
   {
+    "title": "Playtest V1.12",
+    "date": "10 Dec 2026",
+    "notes": [
+      "Pokémon looks on the Celestial Tower's spiral staircases now show their back walking up and their front walking down.",
+      "You can now delete your Unova Online account yourself: launcher, Account, Delete my account (at the bottom). Your game's own save file on your PC is kept. Old direct messages and problem reports are now removed after 90 days.",
+      "Before your first game the launcher now asks the year you were born (it isn't kept) and for you to agree to our Rules and Privacy policy (links to both on the website). It asks again only if they change.",
+      "New on the launcher's Account page: Request a copy of my data. The staff send you a file with everything the server keeps about your account.",
+      "Holiday event: the Yule calendar. From 21 December a holiday tab on the C-Gear opens one door a day, each with a present: coins, items, looks, titles, maybe even a Pokémon. Missed a day? The calendar says how long you can still open it.",
+      "New titles to earn and wear above your name tag (Trainer Card, Awards).",
+      "Somebody is waiting for the first trainer to become Champion...",
+      "Against spam: brand-new trainers wait a few seconds between chat lines for their first minutes, and the same line twice in a row is dropped (\"You just said that.\").",
+      "Staff fixing your save no longer loses your last few minutes of play: your game saves itself first, then the change is made.",
+      "The GTS is safer: only you can take back or collect your own Pokémon.",
+      "Unova Online now always runs the newest version: the launcher updates it for you. When a new version comes out while you play, you get a 10-minute warning, then your game is saved and a box offers to restart and update."
+    ],
+    "fixes": [
+      "Other players now stand on Skyarrow Bridge at the right height (before, they were hidden under it and only their name floated), and walk on the Celestial Tower's spiral staircases instead of popping up on the floor below.",
+      "Looks no longer side-step facing the camera on the Celestial Tower's spiral staircases.",
+      "Other players running across Castelia City's big plaza show the right picture and face the way they're going.",
+      "After a door, people in the next area no longer sometimes appear wearing another player's look.",
+      "\"The server is full\" now says so plainly and asks you to try again in a few minutes.",
+      "Wearing a look in a busy spot (lots of other players in their looks nearby) could leave your trainer invisible and stuck, for example when getting on your bike. Your own trainer now always gets drawn; if there is no room, someone else nearby is shown as a plain trainer on your screen instead."
+    ]
+  },
+  {
     "title": "Playtest V1.11",
     "date": "10 Dec 2026",
     "notes": [
