@@ -1,7 +1,8 @@
 // GET /api/events and /api/leaderboards: the website's live pages (events.html, leaderboards.html).
 // A Cloudflare Pages Function, like status.js: it asks the game server over TCP what the launcher
 // and the C-Gear show ({"t":"status"} for the events calendar, {"t":"tower_board"} for the Battle
-// Tower season, {"t":"ranked_board"} for the ranked ladders), framed "<byte length> <json>", and
+// Tower season, {"t":"ranked_board"} for the ranked ladders, {"t":"tourney_board"} for the newest
+// tournament's bracket), framed "<byte length> <json>", and
 // answers only public things (trainer names, never trainer numbers), cached 60 seconds.
 // A server that doesn't know a message yet answers an error instead: that part is then null, and the
 // page says "not available yet".
@@ -90,6 +91,16 @@ function ranked(r) {
   };
 }
 
+// the newest tournament (tournaments.js publicView()): its bracket as rows, a round's name { h } or
+// a match { a, b, w: 1 = a won / 2 = b won, s: score or BYE / NO-SHOW / STAFF }; names only
+function tournament(b) {
+  if (!b || b.t !== 'tourney_board' || !b.tournament) return null;
+  const t = b.tournament;
+  return { name: str(t.name, 40), state: str(t.state, 12), format: str(t.format, 20), level: str(t.level, 20), bestOf: num(t.bestOf),
+    players: num(t.players), max: num(t.max), start: num(t.start), closes: num(t.closes), champion: str(t.champion, 20) || null,
+    bracket: (t.bracket || []).slice(0, 140).map((r) => (r.h ? { h: str(r.h, 30) } : { a: str(r.a, 20), b: str(r.b, 20), w: num(r.w) || 0, s: str(r.s, 12) })) };
+}
+
 // the events players may see coming, and what's running (staffkit.js upcoming())
 function events(s) {
   return (s.upcoming || []).slice(0, 12).map((e) => ({ title: str(e.title, 80), message: str(e.message, 240), kind: str(e.kind, 20),
@@ -105,9 +116,10 @@ const PAGES = {
       tower: tower(t), ranked: rk ? { on: rk.on, season: rk.season } : null };
   },
   leaderboards: async () => {
-    const [s, t, r] = await ask([{ t: 'status' }, { t: 'tower_board' }, { t: 'ranked_board', limit: 20 }]);
+    const [s, t, r, b] = await ask([{ t: 'status' }, { t: 'tower_board' }, { t: 'ranked_board', limit: 20 }, { t: 'tourney_board' }]);
     if (!s || s.t !== 'status') return { up: false };
-    return { up: true, maintenance: !!s.maintenance, serverTime: num(s.serverTime) || Date.now(), tower: tower(t), ranked: ranked(r) };
+    return { up: true, maintenance: !!s.maintenance, serverTime: num(s.serverTime) || Date.now(), tower: tower(t), ranked: ranked(r),
+      tournament: tournament(b), tournaments: !!(b && b.t === 'tourney_board') };
   },
 };
 

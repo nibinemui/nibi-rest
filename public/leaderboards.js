@@ -1,8 +1,8 @@
 // leaderboards.html: /api/leaderboards (functions/api/[what].js) -> the ranked ladders per format
-// (tabs) and the Battle Tower season's board. Trainer names only.
+// (tabs), the newest tournament's bracket and the Battle Tower season's board. Trainer names only.
 (function () {
   const { el, dayFmt, span, getJSON, trouble } = window.UO;
-  const rankedBox = document.getElementById('ranked'), towerBox = document.getElementById('tower');
+  const rankedBox = document.getElementById('ranked'), towerBox = document.getElementById('tower'), tourBox = document.getElementById('tournament');
   let chosen = 'battle-single';
 
   function table(head, rows) {
@@ -79,9 +79,35 @@
     }
   }
 
+  // the newest tournament: a column per round, each match with its two trainers (the winner bold)
+  function renderTournament(t, known, serverTime) {
+    tourBox.textContent = '';
+    if (!known) { tourBox.append(el('div', 'notice', 'Tournaments arrive with the next server update. Then the latest bracket shows here.')); return; }
+    if (!t) { tourBox.append(el('p', 'empty', 'No tournament yet. When one is announced, sign up on the C-Gear: Battle, Tournaments.')); return; }
+    const rules = `${t.format}, ${t.level}, best of ${t.bestOf}`;
+    const when = t.state === 'signup' ? `Sign-ups are open (${t.players} of ${t.max}) until ${dayFmt.format(new Date(t.closes))}, in ${span(t.closes - serverTime)}. Sign up on the C-Gear: Battle, Tournaments.`
+      : t.state === 'ready' ? `Starts in ${span(t.start - serverTime)} with ${t.players} trainers.`
+      : t.state === 'running' ? `Being played now: ${t.players} trainers.`
+      : t.champion ? `${t.champion} won it!` : 'It is over.';
+    tourBox.append(el('p', 'muted', null, el('strong', null, t.name), ` · ${rules}. ${when}`));
+    if (!t.bracket.some((r) => r.h)) {
+      if (t.bracket.length) tourBox.append(el('p', 'small', `Signed up: ${t.bracket.map((r) => r.a).join(', ')}. The bracket is drawn when sign-ups close.`));
+      return;
+    }
+    const bracket = el('div', 'bracket');
+    let col = null;
+    for (const r of t.bracket) {
+      if (r.h) { col = el('div', 'bracket-round', null, el('h3', 'kicker', r.h.replace(' (NOW)', ''))); if (r.h.includes('(NOW)')) col.classList.add('now'); bracket.append(col); continue; }
+      const side = (name, won) => el('div', `bracket-side${won ? ' won' : ''}`, name === '-' ? 'bye' : name === '?' ? 'to be decided' : name);
+      col.append(el('div', 'bracket-match', null, side(r.a, r.w === 1), side(r.b, r.w === 2), r.s ? el('div', 'bracket-score', r.s === 'STAFF' && !r.w ? 'STAFF DECIDING' : r.s === 'STAFF' ? 'SET BY STAFF' : r.s) : null));
+    }
+    tourBox.append(el('div', 'bracket-wrap', null, bracket));
+  }
+
   function render(d) {
-    if (!d || !d.up) { trouble(rankedBox, d); trouble(towerBox, d); return; }
+    if (!d || !d.up) { trouble(rankedBox, d); trouble(tourBox, d); trouble(towerBox, d); return; }
     renderRanked(d.ranked, d.serverTime || Date.now());
+    renderTournament(d.tournament, d.tournaments, d.serverTime || Date.now());
     renderTower(d.tower);
   }
   const load = () => getJSON('/api/leaderboards').then(render).catch(() => render(null));

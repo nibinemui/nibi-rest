@@ -170,3 +170,14 @@ h3.kicker{font-family:var(--body);font-size:10px;margin:26px 0 12px}
 #tower{scroll-margin-top:90px}
 .chip{white-space:nowrap}
 @media(max-width:560px){.event .when{flex-wrap:wrap;row-gap:6px}.event .when b{white-space:nowrap}}
+
+/* ---- Tournament bracket (leaderboards.js): a column per round */
+.bracket-wrap{overflow-x:auto;margin:0 0 28px}
+.bracket{display:flex;gap:16px;align-items:flex-start;min-width:min-content}
+.bracket-round{display:flex;flex-direction:column;gap:10px;min-width:190px}
+.bracket-round .kicker{margin-bottom:4px}
+.bracket-round.now .kicker{color:var(--teal)}
+.bracket-match{background:var(--panel);border:1px solid var(--line);padding:10px 12px;font-size:14px}
+.bracket-side{color:var(--muted);padding:2px 0}
+.bracket-side.won{color:var(--text);font-weight:800}
+.bracket-score{font-size:10px;font-weight:900;letter-spacing:.16em;color:var(--amber);margin-top:4px}
