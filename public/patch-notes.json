@@ -1,5 +1,33 @@
 [
   {
+    "title": "Playtest V1.13",
+    "date": "19 Dec 2026",
+    "notes": [
+      "One game window per account: if your account is already playing in another window, a second window now waits and tells you so, instead of the two saving over each other.",
+      "Your saves are better protected: an old or interrupted upload can no longer replace a newer save on the server. If the server's copy changed while you played (for example after a staff fix), your game loads the newer copy and asks you to restart.",
+      "Waiting for a full instance: when the instance you pick is full, you can choose to wait in its queue. You join it as soon as someone leaves. If you are still waiting after about a minute, you are put in another instance, and if they are all full the server opens a new one for you (up to a limit; past it you keep waiting). Press B to stop waiting at any time.",
+      "If your connection drops, your place in your instance is kept for you for 10 minutes, so you get back in even if it filled up meanwhile.",
+      "Wonder Cards from the Unova Online team can now show their own text in the game's card album, one before you pick up the gift and one after. Cards from elsewhere keep their usual text.",
+      "Unova Online now needs V1.13. An older version is asked to update; the launcher installs it for you.",
+      "Yule calendar (from 21 Dec): coins, items and titles arrive as soon as you open a box. The two Pokémon boxes are kept safe for you on the server and arrive in a later update.",
+      "The Zorua event in Castelia City is on: visit the house with the little boy and get the game's own Zorua (Lv. 10), once per save. No movie Celebi needed.",
+      "Before a server update the server now saves everyone's game first. If you are in a battle or a menu it waits until you are done, then saves.",
+      "When a new version comes out and you are in a battle, you can finish it: your game saves when the battle is over, and then the launcher installs the update.",
+      "Amelia, the First Champion, has her final team. She warns you before the battle starts. You can beat her only once.",
+      "The C-Gear has a new Tournaments page (BATTLE, Tournaments). No tournaments are running yet: we'll announce the first one.",
+      "The C-Gear home bar now shows its color in the title."
+    ],
+    "fixes": [
+      "Trading: the trade box no longer freezes ('Stopping communications...' on one side, 'The trade has ended.' on the other) when one player stops trading while the other offers a Pokémon that can't be traded.",
+      "Amelia's Absol-Z shows its real pictures again (V1.12 showed a placeholder).",
+      "No more false 'your save was changed outside the game' after being signed out while your save was still uploading.",
+      "Your surf Pokémon no longer gets stuck after a map change.",
+      "You are no longer asked to save twice when the server restarts for an update.",
+      "Several server fixes for the GTS, gifts and titles.",
+      "The connecting screen no longer shows the server's address."
+    ]
+  },
+  {
     "title": "Playtest V1.12",
     "date": "10 Dec 2026",
     "notes": [
