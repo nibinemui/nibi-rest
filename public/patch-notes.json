@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "title": "V1.0-122126 (Release)",
+    "date": "21 Dec 2026",
+    "notes": [
+      "New launcher setting: Settings > Your name tag. Turn it on to see your own name over your character, with your title and guild tag. Everyone else always sees it; it stays off unless you turn it on."
+    ]
+  }
+]
