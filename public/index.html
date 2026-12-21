@@ -86,6 +86,10 @@ h1 .red{color:var(--red)}
 
 .ticker{padding:13px 0;background:var(--amber);color:#17202a;font:900 13px var(--head);letter-spacing:.17em;white-space:nowrap;overflow:hidden}
 .ticker b{color:var(--red);padding:0 22px;font-size:18px}
+.ticker-track{display:inline-flex;animation:ticker 60s linear infinite}
+.ticker-track span{padding-right:0}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none}}
 
 /* ---- The world */
 #world{background:var(--bg-2)}
@@ -244,7 +248,7 @@ footer{padding:28px 0;background:#090e14;border-top:1px solid var(--line-soft);c
   </div>
 </section>
 
-<div class="ticker" aria-hidden="true">BLACK AND WHITE TOGETHER <b>✦</b> TRAINERS WANTED <b>✦</b> YOUR JOURNEY CONTINUES <b>✦</b> BLACK AND WHITE TOGETHER <b>✦</b> TRAINERS WANTED <b>✦</b> YOUR JOURNEY CONTINUES <b>✦</b></div>
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>BLACK AND WHITE TOGETHER <b>✦</b> TRAINERS WANTED <b>✦</b> YOUR JOURNEY CONTINUES <b>✦</b> BLACK AND WHITE TOGETHER <b>✦</b> TRAINERS WANTED <b>✦</b> YOUR JOURNEY CONTINUES <b>✦</b> BLACK AND WHITE TOGETHER <b>✦</b> TRAINERS WANTED <b>✦</b> YOUR JOURNEY CONTINUES <b>✦</b> BLACK AND WHITE TOGETHER <b>✦</b> TRAINERS WANTED <b>✦</b> YOUR JOURNEY CONTINUES <b>✦</b> </span><span>BLACK AND WHITE TOGETHER <b>✦</b> TRAINERS WANTED <b>✦</b> YOUR JOURNEY CONTINUES <b>✦</b> BLACK AND WHITE TOGETHER <b>✦</b> TRAINERS WANTED <b>✦</b> YOUR JOURNEY CONTINUES <b>✦</b> BLACK AND WHITE TOGETHER <b>✦</b> TRAINERS WANTED <b>✦</b> YOUR JOURNEY CONTINUES <b>✦</b> BLACK AND WHITE TOGETHER <b>✦</b> TRAINERS WANTED <b>✦</b> YOUR JOURNEY CONTINUES <b>✦</b> </span></div></div>
 
 <section id="world">
   <div class="wrap two">
@@ -344,7 +348,7 @@ footer{padding:28px 0;background:#090e14;border-top:1px solid var(--line-soft);c
     <div class="newsgrid">
       <article class="note">
         <div class="badge" aria-hidden="true"><b>V1.0</b><small>20 Dec</small></div>
-        <div class="note-copy"><div class="tag">V1.0-122026 (RELEASE) / DECEMBER 2026</div><h3>The public release</h3><p>Unova Online is out of playtest: V1.0-122026 is the public release, on PC and Android.</p><p>Your saves are better protected: one game window per account, and an old upload can no longer replace a newer save. Picked an instance that is full? You can choose to wait in its queue: you join as soon as a place opens, and after about a minute the server puts you in another instance, opening a new one if they are all full. Wonder Cards from the team can now carry their own text in the game’s card album. A trade can no longer freeze when one player stops while the other offers. The Zorua event is on in Castelia City, and the Yule calendar opens on 21 December. Amelia, the First Champion, now has her icy battle and her full song. V1.0-122026 is required: the launcher updates you by itself; the full list is in the <a href="patch-notes.html">patch notes</a>.</p></div>
+        <div class="note-copy"><div class="tag">V1.0-122026 (RELEASE) / DECEMBER 2026</div><h3>The public release</h3><p>Unova Online is out of playtest: V1.0-122026 is the public release, on PC and Android.</p><p>Your saves are better protected: one game window per account, and an old upload can no longer replace a newer save. Picked an instance that is full? You can choose to wait in its queue: you join as soon as a place opens, and after about a minute the server puts you in another instance, opening a new one if they are all full. Wonder Cards from the team can now carry their own text in the game’s card album. A trade can no longer freeze when one player stops while the other offers. The Zorua event is on in Castelia City, and the Yule calendar opens on 21 December. V1.0-122026 is required: the launcher updates you by itself; the full list is in the <a href="patch-notes.html">patch notes</a>.</p></div>
       </article>
     </div>
     <div class="actions"><a class="btn btn-outline" href="news.html">See all updates →</a><a class="btn btn-outline" href="events.html">What's on now →</a></div>
