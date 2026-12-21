@@ -25,6 +25,11 @@ All artwork lives in `public/images/`. The screenshots are taken from Unova Onli
 | `trainer-looks.png` | The Looks shop |
 | `shiny-announcement.png` | A shiny wild Pokémon and its chat announcement |
 | `cgear-home.png` | The C-Gear home screen |
-| `unova-online-logo.png`, `favicon.png` | The Unova Online logo |
+| `logo.webp` | The Unova Online logo (chrome UNOVA, blue ONLINE), in the header and the home hero |
+| `icon-192.png`, `favicon-32.png`, `apple-touch-icon.png` | The round "UO" badge: news cards, browser tab, phone home screen |
+| `og-logo.png` | The link preview picture (Discord, X and so on): the logo over the crowd in Accumula Town |
+| `unova-online-logo.png`, `favicon.png`, `og-card.png` | The old logo and preview picture, no longer used by the pages |
+
+The colours and the logo look (chrome silver, electric blue, italic headings) live in `public/theme.css`, loaded last on every page.
 
 To replace a picture, overwrite the file with one of the same aspect ratio (feature cards are 520:192, two DS screens side by side). Pokémon and related names are trademarks of their respective owners; this is a fan project.

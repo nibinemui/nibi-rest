@@ -1,0 +1,104 @@
+/* Unova Online logo look: loaded last on every page, so it wins over each page's own styles.
+   Dark navy/black base, chrome silver (like "UNOVA") and electric blue (like "ONLINE"),
+   bold italic headings, thick dark outlines with a light edge. */
+:root{
+  --bg:#060a14; --bg-2:#0a1120; --panel:#0e1829; --panel-2:#13203a; --line:#22344f; --line-soft:rgba(200,225,255,.12);
+  --text:#eef3f8; --muted:#a9b7c6; --dim:#7d8ea4;
+  --teal:#3cc8ff; --teal-deep:#0d4f9e; --blue:#1e8bff;
+  --chrome:linear-gradient(180deg,#ffffff 0%,#eef2f6 38%,#a7b1bc 50%,#d9e0e7 66%,#ffffff 100%);
+  --electric:linear-gradient(180deg,#9df0ff 0%,#4fd3ff 40%,#1688f5 54%,#2fb6ff 78%,#8ae8ff 100%);
+  --btn-blue:linear-gradient(180deg,#58d6ff 0%,#1e9bff 48%,#0a62e0 100%);
+}
+body{background:var(--bg)}
+::selection{background:#1e8bff;color:#fff}
+
+/* ---- Headings: heavy italic, chrome on the big ones */
+h1,h2,h3{font-style:italic;font-weight:900;letter-spacing:.01em}
+h1{background:var(--chrome);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 2px 0 #000) drop-shadow(0 6px 18px #0009);padding-right:.08em}
+h1 span,h1 .outline,h1 .red{-webkit-text-stroke:0;-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 .outline{background-image:var(--chrome)}
+h1 .red,.intro h1 span{background-image:var(--electric)}
+.intro h1 span{color:transparent}
+.community h2,.help h2{background:var(--chrome);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
+.kicker,.tag{color:#c9d3dd}
+.kicker:before{content:"";display:inline-block;width:18px;height:3px;margin-right:10px;vertical-align:middle;background:var(--btn-blue);transform:skewX(-20deg)}
+.eyebrow{color:var(--teal)}
+.eyebrow:before{background:linear-gradient(90deg,#d9e0e7,var(--teal))}
+
+/* ---- Buttons: electric blue with a dark outline and a white edge, chrome for the second one */
+.btn{font-style:italic}
+.btn-red,nav .cta{background:var(--btn-blue);color:#fff;text-shadow:0 1px 0 #003a8c;box-shadow:inset 0 0 0 2px #ffffff59,inset 0 -3px 0 #0003}
+.btn-red:hover,nav .cta:hover{background:linear-gradient(180deg,#7fe2ff 0%,#3aaeff 48%,#1272ec 100%)}
+.btn-outline{border:0;background:linear-gradient(180deg,#ffffff1f,#ffffff08);box-shadow:inset 0 0 0 2px #cfd8e2b3;color:#eef3f8}
+.btn-outline:hover{box-shadow:inset 0 0 0 2px #fff;background:#ffffff1a}
+.btn:focus-visible,nav a:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+
+/* ---- Top strip, header, logo */
+.topline{height:4px;background:linear-gradient(90deg,#8e99a6 0%,#f4f7fa 30%,#b8c2cc 48%,#2fb6ff 52%,#1e8bff 75%,#7fe2ff 100%)}
+header{background:rgba(6,10,20,.92);border-bottom:1px solid #2fb6ff2e;box-shadow:0 1px 0 #000}
+.brand{gap:0}
+.brand img{width:auto;height:52px;filter:drop-shadow(0 2px 6px #000a)}
+nav{color:#c9d3dd}
+nav a[aria-current=page]{box-shadow:0 2px 0 var(--teal)}
+nav .cta{box-shadow:inset 0 0 0 2px #ffffff59,inset 0 -3px 0 #0003}
+@media(max-width:1060px){nav{background:#080e1b}}
+
+/* ---- Home hero: the logo on a night-city glow, with a silver swoosh */
+.hero{background:radial-gradient(ellipse at 22% 30%,#1e8bff2e,transparent 45%),radial-gradient(ellipse at 80% 55%,#2fb6ff26,transparent 42%),linear-gradient(170deg,#04070f 0%,#091427 55%,#0b1b36 100%)}
+.hero:before{background-image:linear-gradient(#9fd8ff0a 1px,transparent 1px),linear-gradient(90deg,#9fd8ff0a 1px,transparent 1px)}
+.hero:after{content:"";position:absolute;left:-10%;right:-10%;bottom:-210px;height:300px;border-radius:50%;
+  border-top:3px solid #d9e0e766;box-shadow:0 -2px 0 #2fb6ff40,0 -30px 80px #1e8bff1f;pointer-events:none}
+.hero-logo{display:block;width:min(500px,100%);height:auto;margin:0 0 22px -6px;filter:drop-shadow(0 10px 30px #1e8bff40) drop-shadow(0 4px 8px #000c)}
+.hero h1{margin-top:6px}
+.hero p{color:#c3cfdb}
+.hero .screen:after{box-shadow:inset 0 0 0 2px #3cc8ff66}
+.screen{background:#03060c;box-shadow:0 0 0 2px #000,0 0 0 3px #d9e0e740,0 18px 50px #000a,0 0 44px #1e8bff22}
+.screen figcaption{background:#050a14e6;border-left-color:var(--teal);font-style:italic}
+
+/* the band under the hero: chrome with blue stars */
+.ticker{background:linear-gradient(180deg,#ffffff 0%,#dfe5eb 45%,#a9b3be 52%,#e6ebf0 100%);color:#0a1224;font-style:italic;border-top:2px solid #000;border-bottom:2px solid #000}
+.ticker b{color:#1e8bff}
+
+/* ---- Sections and cards */
+.features,.news{background:#0a1222}
+#world,.faq{background:var(--bg-2)}
+.card:hover{border-color:#3cc8ff80}
+.card .number,.note .badge small{font-style:italic}
+.note .badge{background:radial-gradient(circle at 50% 45%,#16408a,#0a1324 72%)}
+.note .badge img{filter:drop-shadow(0 4px 10px #000a)}
+.community{background:radial-gradient(ellipse at 50% 0%,#14408a 0%,#0a1428 55%,#060a14 100%)}
+.community:before{border-color:#9fd8ff26;box-shadow:0 0 0 50px #3cc8ff08,0 0 0 110px #3cc8ff05}
+.faqlist summary{font-style:italic}
+.steps li{border-radius:0;clip-path:var(--cut);background:var(--panel);border:0;box-shadow:inset 0 0 0 1px var(--line)}
+.steps li::before{background:var(--btn-blue);box-shadow:0 0 0 2px #000,0 0 0 3px #d9e0e799}
+
+/* ---- How to join (guide.html) */
+.intro{background:radial-gradient(ellipse at 80% 30%,#1e8bff33,transparent 45%),linear-gradient(170deg,#04070f 0%,#091427 60%,#0b1b36 100%)}
+.intro:before{background-image:linear-gradient(#9fd8ff0a 1px,transparent 1px),linear-gradient(90deg,#9fd8ff0a 1px,transparent 1px)}
+.toc a:before{background:var(--btn-blue);font-style:normal}
+.step h2 b{background:var(--electric);-webkit-background-clip:text;background-clip:text;color:transparent}
+.help{background:radial-gradient(ellipse at 50% 0%,#14408a 0%,#0a1428 58%,#060a14 100%)}
+
+/* ---- Patch notes */
+.release{border-radius:0;clip-path:var(--cut);background:var(--panel);border-color:var(--line)}
+.release:first-of-type{border-color:#3cc8ff8c;box-shadow:inset 0 0 0 1px #3cc8ff33,0 0 30px #1e8bff1a}
+.release h2{font-style:italic}
+.release .new{background:var(--btn-blue);font-style:italic}
+
+/* ---- Inner pages */
+.page{background:radial-gradient(ellipse at 85% 0%,#1e8bff1f,transparent 40%)}
+.tabs button{font-style:italic}
+.tabs button[aria-selected=true]{background:var(--btn-blue);border-color:#bfe9ff;color:#fff}
+.note .badge b{background:var(--chrome);-webkit-background-clip:text;background-clip:text;color:transparent;font-style:italic}
+.page .month{font-style:italic}
+
+/* ---- Footer */
+footer{background:#03060c;border-top:1px solid #2fb6ff2e}
+.foot strong{font-style:italic;font-weight:900;background:var(--chrome);-webkit-background-clip:text;background-clip:text;color:transparent}
+.foot strong span{background:var(--electric);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+@media(max-width:560px){
+  .brand img{height:38px}
+  .hero-logo{width:100%;margin-left:-4px}
+}
