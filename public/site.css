@@ -181,3 +181,12 @@ h3.kicker{font-family:var(--body);font-size:10px;margin:26px 0 12px}
 .bracket-side{color:var(--muted);padding:2px 0}
 .bracket-side.won{color:var(--text);font-weight:800}
 .bracket-score{font-size:10px;font-weight:900;letter-spacing:.16em;color:var(--amber);margin-top:4px}
+
+/* downloads.html */
+.downloads{margin-bottom:34px}
+.box.dl{display:flex;flex-direction:column;gap:6px}
+.box.dl h2{margin:0 0 6px}
+.box.dl .btn{align-self:flex-start;margin-top:8px}
+.dl-ver{color:var(--text,#fff);font-weight:700;font-size:14px;margin:4px 0}
+.box.dl .btn{color:#fff;text-decoration:none}
+.box.dl .btn[hidden]{display:none}
