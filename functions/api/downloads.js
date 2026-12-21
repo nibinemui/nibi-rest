@@ -3,6 +3,8 @@
 // latest.json for the PC game (the launcher's own update check reads the same file) and, once there is
 // one, latest-android.json for the Android app ({ version, url, size? }). Read here, server side, because
 // the download site sends no CORS headers. Only https links on that site are passed on; cached 5 minutes.
+import { askServer } from './status.js';
+
 const SITE = 'https://downloads.unovaonline.nibi.rest';
 
 // one read; a hiccup (the download site busy, a release mid-upload) is tried again up to 3 times
@@ -28,7 +30,16 @@ async function readOnce(name, fresh) {
 }
 
 export async function onRequestGet() {
-  const [pc, android] = await Promise.all([read('latest.json'), read('latest-android.json')]);
+  let [pc, android] = await Promise.all([read('latest.json'), read('latest-android.json')]);
+  // the download site can't be read from here (seen from some places): the game server knows the newest
+  // build's name, and the release tool always names its file UnovaOnline-<name>.zip
+  if (!pc) {
+    try {
+      const s = await askServer();
+      const v = typeof s.latest === 'string' ? s.latest : '';
+      if (/^[A-Za-z0-9._-]{1,40}$/.test(v)) pc = { version: v, url: `${SITE}/UnovaOnline-${v}.zip`, size: null, published: null };
+    } catch { /* no server either */ }
+  }
   // a missing PC build is never kept by browsers (it was a hiccup: the next look asks again)
   return new Response(JSON.stringify({ pc, android }), { headers: { 'content-type': 'application/json', 'cache-control': pc ? 'public, max-age=120' : 'no-store' } });
 }

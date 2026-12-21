@@ -26,7 +26,7 @@ function firstMessage(bytes) {
   return new TextDecoder().decode(bytes.subarray(space + 1, space + 1 + len));
 }
 
-async function askServer() {
+export async function askServer() {
   const socket = connect({ hostname: HOST, port: PORT });
   const timer = new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), TIMEOUT_MS));
   const talk = (async () => {
