@@ -11,11 +11,18 @@
       link.hidden = false;
     } else { ver.textContent = none; link.hidden = true; }
   }
-  getJSON('/api/downloads').then((d) => {
-    show('pc', d.pc, 'The PC download can\'t be found right now. Try again in a minute, or ask in the Discord.');
-    show('android', d.android, 'Coming soon. Watch the Discord for the Android release.');
-  }).catch(() => {
-    show('pc', null, 'The download list can\'t be loaded right now. Try again in a minute, or ask in the Discord.');
-    show('android', null, 'Coming soon. Watch the Discord for the Android release.');
-  });
+  // tried again by itself a few times: a hiccup shouldn't need a reload
+  function load(tries) {
+    const url = '/api/downloads' + (tries < 3 ? `?t=${Date.now()}` : '');
+    getJSON(url).then((d) => {
+      if (!d.pc && tries > 0) { setTimeout(() => load(tries - 1), 2500); return; }
+      show('pc', d.pc, 'The PC download can\'t be found right now. Try again in a minute, or ask in the Discord.');
+      show('android', d.android, 'Coming soon. Watch the Discord for the Android release.');
+    }).catch(() => {
+      if (tries > 0) { setTimeout(() => load(tries - 1), 2500); return; }
+      show('pc', null, 'The download list can\'t be loaded right now. Try again in a minute, or ask in the Discord.');
+      show('android', null, 'Android: ask in the Discord.');
+    });
+  }
+  load(3);
 })();
