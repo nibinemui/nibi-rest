@@ -1,5 +1,16 @@
 [
   {
+    "title": "V1.0-122226-2 (Release)",
+    "date": "22 Dec 2026",
+    "notes": [
+      "62 new looks in the Looks shop: N, Bianca, Ingo and Emmet, Cedric Juniper, Ace Trainers, the Lady, the Rich Boy, the Lass and many more.",
+      "Try a look before you unlock it: tap it in the Looks shop, then Try it. You wear it for a minute, and only you see it."
+    ],
+    "fixes": [
+      "Some looks had the wrong name. The Backpacker is now called the Fisherman, the Waitress is the Maid, and Drayden and the Sages have their right names. If you own one, you keep it."
+    ]
+  },
+  {
     "title": "V1.0-122326 (Release)",
     "date": "23 Dec 2026",
     "notes": [
