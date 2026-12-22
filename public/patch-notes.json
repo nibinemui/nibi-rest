@@ -1,5 +1,18 @@
 [
   {
+    "title": "V1.0-122326 (Release)",
+    "date": "23 Dec 2026",
+    "notes": [
+      "Swap missions you don't want: up to 3 daily and 3 weekly ones a day. On the C-Gear's Missions page, tap the button with the two arrows, then the mission.",
+      "The C-Gear scrolls: drag long lists, chats and the news, use the mouse wheel, or pull the thin bar on the right.",
+      "Letters from the staff can be longer. Read them on the C-Gear: Social, Messages.",
+      "The Privacy policy now covers Discord support tickets, so the launcher asks you to agree once more."
+    ],
+    "fixes": [
+      "Your window size and place are kept even if the game closes unexpectedly."
+    ]
+  },
+  {
     "title": "V1.0-122226 (Release)",
     "date": "22 Dec 2026",
     "notes": [
