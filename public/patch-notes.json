@@ -1,5 +1,15 @@
 [
   {
+    "title": "V1.0-122226 (Release)",
+    "date": "22 Dec 2026",
+    "notes": [
+      "The game remembers your window size.",
+      "Fixed random speed-ups.",
+      "Fixed a nameless copy of a player that could lock you in place.",
+      "Amelia's Champion entrance now shows in link battles."
+    ]
+  },
+  {
     "title": "V1.0-122126 (Release)",
     "date": "21 Dec 2026",
     "notes": [
