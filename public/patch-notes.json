@@ -1,5 +1,14 @@
 [
   {
+    "title": "V1.0-122226-5 (Release)",
+    "date": "22 Dec 2026",
+    "notes": [
+      "Your look now shows in battle cut-ins. When a rival, Gym Leader or Elite Four battle opens with the big VS picture, you appear as your look instead of the usual trainer.",
+      "Battles against other players open with a VS cut-in when your opponent wears one of these looks.",
+      "It works for the looks the game has a picture for: Cheren, Bianca, N, Ghetsis, Alder, the Gym Leaders and the Elite Four. Other looks keep the usual trainer picture."
+    ]
+  },
+  {
     "title": "V1.0-122226-4 (Release)",
     "date": "22 Dec 2026",
     "notes": [
