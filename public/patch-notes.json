@@ -1,5 +1,16 @@
 [
   {
+    "title": "V1.0-122226-4 (Release)",
+    "date": "22 Dec 2026",
+    "notes": [
+      "Search the Pokémon Market: type a name, show only shinies, and sort by newest, cheapest or level.",
+      "The Wanted list: looking for a Pokémon? On the Pokémon Market, open Wanted, type its name, tap Add and set the most you would pay. You get a message when one goes on sale.",
+      "Guild goals: every guild gets a goal each week, like hatching eggs or evolving Pokémon together. When your guild reaches it, everyone who helped enough gets 40 Castelia Coins. See it on your Guild page.",
+      "Catching contests: during one, everyone hunts in the same area and the best catch wins Castelia Coins. Save once after it starts to enter, then save again after you catch something. Watch the Events page for the next one.",
+      "The Items page is now called Shops. On the C-Gear: Trade, Shops."
+    ]
+  },
+  {
     "title": "V1.0-122226-3 (Release)",
     "date": "22 Dec 2026",
     "notes": [
