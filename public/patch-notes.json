@@ -1,5 +1,23 @@
 [
   {
+    "title": "V1.1 (Release)",
+    "date": "24 Dec 2026",
+    "notes": [
+      "Pokémon Training: change a Pokémon's nature for 1,000 Castelia Coins, or set one of its IVs to any number from 0 to 31 for 500. On the C-Gear: Trade, Shops, Pokémon Training. Pick a Pokémon in your party and tap what you want to change. Your game saves by itself afterwards. Eggs can't be trained.",
+      "Pokémon titles: catch the same Pokémon in the wild, or evolve into it, again and again to earn a title for it. 5 makes you a Fan, 25 an Enthusiast, 50 a Superfan, 100 an Expert, 250 a Specialist, 500 a Devotee and 1,000 a Master. Wear one and it moves up by itself. Earlier ones count too, from your next save on. Trades, eggs, gifts and events don't.",
+      "Legendary and mythical Pokémon earn titles by training one instead: having it makes you a Fan, level 80 an Enthusiast, 90 a Superfan and 100 an Expert. From there EVs take you up to Master, with all of them trained. It has to be yours from the start, not traded.",
+      "140 new Pokémon looks: many more Unova Pokémon can now walk around as looks. They are never sold: reach Master, the highest title for a Pokémon, and its look is yours. A few Pokémon don't have a look yet. Drawn by fans; the artists are in the credits that come with the game.",
+      "The C-Gear's Social, Trade and Battle pages have a new design: two columns, like Shops, so there is less scrolling.",
+      "Android: set a password for your account and add an email, right on the app's start page. You can also change your password there, or get back in if you forgot it. A password lets you sign in on any phone or PC.",
+      "PC: the launcher's trainer card now shows your look, your title, your party, the real Gym badges and your Castelia Coins.",
+      "Fixed: in the Battle Subway, you and your opponent could be invisible on the train, and their speech bubble was in the wrong place.",
+      "Fixed: in Pokémon White, the whole-party Exp. Share option did nothing. Now your whole party gets experience there too.",
+      "Fixed: in Pokémon White, the ABC button in chat got stuck on \"Opening the keyboard...\".",
+      "Android: the open/close and microphone buttons are gone from the on-screen controls.",
+      "PC: the Controls page keeps only the DS buttons, fullscreen and mute. Reset, microphone, screen swap and the DSi buttons are gone."
+    ]
+  },
+  {
     "title": "V1.0-122226-5 (Release)",
     "date": "22 Dec 2026",
     "notes": [
