@@ -1,5 +1,14 @@
 [
   {
+    "title": "V1.1-122426-2 (Release)",
+    "date": "24 Dec 2026",
+    "notes": [
+      "Eevee: a Dawn Stone now evolves it into Espeon, and a Dusk Stone into Umbreon. High friendship still works too.",
+      "Wonder Trade: the page on the C-Gear now shows what to do in four short steps, and tells you when your new Pokémon is ready to collect.",
+      "The GTS and other online messages now say Unova Online instead of Nintendo Wi-Fi Connection. If something goes wrong, the message tells you what to do next."
+    ]
+  },
+  {
     "title": "V1.1 (Release)",
     "date": "24 Dec 2026",
     "notes": [
