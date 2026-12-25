@@ -1,5 +1,23 @@
 [
   {
+    "title": "V1.1-122426-9 (Release)",
+    "date": "24 Dec 2026",
+    "notes": [
+      "GTS: the little trainer in the GTS room is now your look instead of Hilda or Hilbert.",
+      "Music: the launcher's Music page has a new group for older legendary Pokémon, for your own battle songs.",
+      "Unova's legendary Pokémon, like Cobalion, Reshiram and Kyurem, now each make their own entrance and fight in a battle place of their own.",
+      "PokéNav: a small pin button on the C-Gear's main menu tells you where any Pokémon lives. It shows what is on the map you are on, finds any Pokémon by name, and picks up the signal of legendary Pokémon.",
+      "A shiny legendary Pokémon now makes a special entrance: you know it is shiny before you see it.",
+      "Fixed: picking up an item on your bike with a look on took you off the bike.",
+      "Fixed: after leaving a trade, the game could stand still for a while and then not save. It saves now, and tells you when a save takes longer than usual.",
+      "Fixed: names above players disappeared or sat in the wrong place on Skyarrow Bridge.",
+      "Reporting a problem now sends the record of the time you really played.",
+      "Your own name now shows above your character from the start. Hide it in the launcher under Settings, Your name tag. That switch now works right away while you play.",
+      "When staff change your name, your game shows the new one right away.",
+      "Black City and White Forest: real players now stand there, with their own look and team. New ones move in every day, and you can battle each of them once a day. Don't want to be one of them? Enter LEAVECITY where you enter gift codes."
+    ]
+  },
+  {
     "title": "V1.1-122426-2 (Release)",
     "date": "24 Dec 2026",
     "notes": [
