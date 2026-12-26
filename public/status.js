@@ -6,7 +6,12 @@
   const timeFmt = new Intl.DateTimeFormat(undefined, { hour: 'numeric', minute: '2-digit', second: '2-digit' });
   const set = (id, text) => { document.getElementById(id).textContent = text; };
   // "Playtest-V1.11-121026" -> "Playtest V1.11"
-  const buildName = (v) => { const m = /^(.*?)-(V\d+(?:\.\d+)*)\b/i.exec(v || ''); return m ? `${m[1].replace(/-/g, ' ')} ${m[2]}` : (v || '–'); };
+  // "Release-V1.1e-122626" -> "V1.1e (26 Dec 2026)": it follows every update by itself
+  const buildName = (v) => {
+    const m = /(V\d+(?:\.\d+)*[a-z]?)-(\d\d)(\d\d)(\d\d)((?:-\d+)?)$/i.exec(v || '');
+    const month = m && 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[m[2] - 1];
+    return month ? `${m[1]}${m[5]} (${Number(m[3])} ${month} 20${m[4]})` : (v || '–').replace(/-/g, ' ');
+  };
 
   function render(s) {
     const up = s && s.up, maint = up && s.maintenance;
