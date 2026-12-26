@@ -1,5 +1,15 @@
 [
   {
+    "title": "V1.1d-122526 (Release)",
+    "date": "25 Dec 2026",
+    "notes": [
+      "Autosaves no longer slow your game down: a save that took about 3 seconds now takes less than half a second.",
+      "Fixed: the first save after a trade could hold you still for 10 seconds or more. It's just as quick now.",
+      "New kind of event: EXP bonus. While one runs, your Pokémon get more Exp. Points from battles. Look for it on the C-Gear's Events page.",
+      "Announcements: a new button on the C-Gear under SOCIAL keeps the latest news from the server in one place, with a number when there's something new."
+    ]
+  },
+  {
     "title": "V1.1c-122526 (Release)",
     "date": "25 Dec 2026",
     "notes": [
