@@ -1,5 +1,19 @@
 [
   {
+    "title": "V1.1e-122626 (Release)",
+    "date": "26 Dec 2026",
+    "notes": [
+      "The scrolling boards in the gatehouses are part of Unova Online now: messages from the staff, how many trainers are online, the latest shiny or rare legendary, the running event and the top of the ranked ladder.",
+      "Put your own message on those boards: C-Gear, TRADE, Shops, Billboard. 150 Castelia Coins for 24 hours, on every gate.",
+      "Special formats: a new button under BATTLE, Casual Battles, when the staff have set some up. Each has its own rules and its own queue, and nothing is rated.",
+      "When a Repel wears off and you have another one, the game asks if you want to use it, like in Black 2 and White 2.",
+      "Play as the other one: Hilbert and Hilda are in the Looks shop for 250 Castelia Coins. You see the one you didn't start the game as, with their own bike, surfing and Poké Ball throw.",
+      "Fixed: right after walking into some buildings, other players could look like your own trainer until you left.",
+      "Tornadus and Thundurus roaming Unova now get their own special entrance when you meet them.",
+      "Android: fixed the game coming back offline after your phone closed it in the background. It returns to the launcher now, so you can sign in and keep playing online."
+    ]
+  },
+  {
     "title": "V1.1d-122526 (Release)",
     "date": "25 Dec 2026",
     "notes": [
