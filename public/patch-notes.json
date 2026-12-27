@@ -1,5 +1,16 @@
 [
   {
+    "title": "V1.1f-122626 (Release)",
+    "date": "26 Dec 2026",
+    "notes": [
+      "Billboard messages: pick which gates yours goes on, one or as many as you like. 150 Castelia Coins for each gate, for 24 hours. C-Gear, TRADE, Shops, Billboard.",
+      "New item: the Mirror Herb, in the Poké Mart for 20,000 Pokédollars, 2 a day. C-Gear, TRADE, Shops, Poké Mart, last page.",
+      "Mirror Herb in the Day Care: the Pokémon holding it passes its first move to its partner (if it has a free move slot) and to the Egg, when it's an Egg Move they can learn. The herb isn't used up.",
+      "Mirror Herb in battle: when a foe raises its stats, the holder gets the same raise, once. Then the herb is used up.",
+      "Dusk Stones and Dawn Stones can be sold on the Item Board."
+    ]
+  },
+  {
     "title": "V1.1e-122626 (Release)",
     "date": "26 Dec 2026",
     "notes": [
