@@ -1,5 +1,22 @@
 [
   {
+    "title": "V1.1g-122626 (Release)",
+    "date": "26 Dec 2026",
+    "notes": [
+      "Choose your own shiny odds: the server's boosted odds or the games' own 1 in 8192. Separate switches for Eggs, wild Pokémon, legendaries, Fossils, gift Pokémon and trades with NPCs. Open your trainer card on the C-Gear and tap the cog.",
+      "Your starter's shiny odds have their own switch in the launcher's settings, for new games.",
+      "Play together: party members in the same place get 10% more Exp. Points in battle.",
+      "New look for your profile and trainer card, with up to five stars to earn. The card's color changes with them.",
+      "Friends list: see each friend's favorite Pokémon and card color.",
+      "Leaderboards: medals for the top three, a badge for every rank, and your own place always shows.",
+      "Missions: bigger progress bars, and a little celebration when you finish one.",
+      "Guilds: the owner can pick a crest from 12 pictures and 6 colors. It shows on members' profiles and trainer cards.",
+      "The cog on your trainer card also has your settings: who can watch your battles, Exp. Share, music and name tags.",
+      "After you beat the game, 130 more Pokémon families from other regions appear in the wild. The PokéNav shows where.",
+      "Older legendaries and mythicals you meet in the wild now play Unova's own legendary battle music."
+    ]
+  },
+  {
     "title": "V1.1f-122626 (Release)",
     "date": "26 Dec 2026",
     "notes": [
