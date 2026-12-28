@@ -112,7 +112,8 @@ td.name{font-weight:700}
 .event h3{font-size:25px;margin:8px 0}
 .event p{color:var(--muted);font-size:13px;line-height:1.7;margin:0}
 .event.k-swarm,.event.k-wild{--accent:var(--green)}.event.k-coins{--accent:var(--amber)}.event.k-npc{--accent:var(--red)}
-.event.k-gift,.event.k-code{--accent:var(--purple)}.event.k-shiny{--accent:#f2d24b}.event.k-tower{--accent:var(--blue)}
+.event.k-gift,.event.k-code{--accent:var(--purple)}.event.k-shiny{--accent:#f2d24b}.event.k-tower,.event.k-tournament{--accent:var(--blue)}
+.event.k-exp,.event.k-goal,.event.k-contest{--accent:var(--green)}.event.k-yule{--accent:var(--red)}
 
 /* status */
 .state{display:flex;align-items:center;gap:18px;padding:28px;background:var(--panel);border:1px solid var(--line)}

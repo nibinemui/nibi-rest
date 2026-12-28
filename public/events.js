@@ -3,7 +3,8 @@
 (function () {
   const { el, dateFmt, dayFmt, span, getJSON, trouble } = window.UO;
   const KINDS = { swarm: 'Swarm', wild: 'Wild Pokémon', shiny: 'Shiny odds', coins: 'Coin bonus', npc: 'Boss trainer',
-    news: 'News', code: 'Gift code', gift: 'Gift', tower: 'Battle Tower season' };
+    news: 'News', code: 'Gift code', gift: 'Gift', tower: 'Battle Tower season', exp: 'EXP bonus', goal: 'Community goal',
+    yule: 'Yule calendar', contest: 'Catching contest', tournament: 'Tournament' };
   const evBox = document.getElementById('events'), seasonBox = document.getElementById('seasons');
 
   function eventCard(e, now) {
