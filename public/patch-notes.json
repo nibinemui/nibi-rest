@@ -1,5 +1,34 @@
 [
   {
+    "title": "V1.1j-122826 (Release)",
+    "date": "28 Dec 2026",
+    "notes": [
+      "Autosaves are much smoother: the pause is now about a tenth of a second.",
+      "Mystery Gift goes straight to Unova Online, with no connection menus in between.",
+      "A shorter title menu: Continue, New Game and Mystery Gift.",
+      "The last Nintendo Wi-Fi messages now say Unova Online.",
+      "A crash or lost connection in the middle of a GTS trade no longer loses your Pokémon.",
+      "Your look stays on after a battle in a gatehouse.",
+      "Your game settings stay put when you open two windows at the same time (PC).",
+      "After several wrong battle codes in a row, there is a short wait before the next try."
+    ]
+  },
+  {
+    "title": "V1.1i-122726 (Release)",
+    "date": "27 Dec 2026",
+    "notes": [
+      "Names above players no longer show over menus and message boxes.",
+      "Items and saves are safe if your connection drops.",
+      "Popups and message boxes now show with the OpenGL renderer (PC).",
+      "Resetting during a link battle no longer leaves you stuck in it.",
+      "Long lists on the C-Gear work all the way down.",
+      "Tournament matches no longer get stuck.",
+      "Ranked: the winner is always recorded correctly.",
+      "Forgetting an account in the launcher asks you first.",
+      "Closing the game yourself no longer takes 20 seconds or more when the server can't be reached."
+    ]
+  },
+  {
     "title": "V1.1g-122626 (Release)",
     "date": "26 Dec 2026",
     "notes": [
