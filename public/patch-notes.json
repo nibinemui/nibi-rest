@@ -1,5 +1,14 @@
 [
   {
+    "title": "V1.1k-122926 (Release)",
+    "date": "29 Dec 2026",
+    "notes": [
+      "Discord now shows Unova Online properly: our icon, the version, where you are and who you are battling (PC).",
+      "Don't want your friends to see it? Turn it off in the launcher: Settings > Discord status.",
+      "Missions are now completely random, so every day can be a different mix."
+    ]
+  },
+  {
     "title": "V1.1j-122826 (Release)",
     "date": "28 Dec 2026",
     "notes": [
