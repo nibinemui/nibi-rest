@@ -42,7 +42,7 @@ header{background:rgba(6,10,20,.92);border-bottom:1px solid #2fb6ff2e;box-shadow
 nav{color:#c9d3dd}
 nav a[aria-current=page]{box-shadow:0 2px 0 var(--teal)}
 nav .cta{box-shadow:inset 0 0 0 2px #ffffff59,inset 0 -3px 0 #0003}
-@media(max-width:1060px){nav{background:#080e1b}}
+@media(max-width:1240px){nav{background:#080e1b}}
 
 /* ---- Home hero: the logo on a night-city glow, with a silver swoosh */
 .hero{background:radial-gradient(ellipse at 22% 30%,#1e8bff2e,transparent 45%),radial-gradient(ellipse at 80% 55%,#2fb6ff26,transparent 42%),linear-gradient(170deg,#04070f 0%,#091427 55%,#0b1b36 100%)}

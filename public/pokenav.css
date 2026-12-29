@@ -22,3 +22,5 @@
 .pk .ty span{background:#101b2c;color:#e8f0f8;border:1px solid #2b4866;display:inline-flex;align-items:center;gap:6px}
 .pk .ty span i{width:9px;height:9px;border-radius:50%}
 .pk li .lv{flex-basis:112px;white-space:nowrap}
+.pk li em.live{background:linear-gradient(160deg,#7ff3ee,#2fb8f2);color:#04101f}
+.pk #fresh{margin:0 0 4px;font-size:14px}

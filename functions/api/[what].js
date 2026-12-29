@@ -1,4 +1,4 @@
-// GET /api/events and /api/leaderboards: the website's live pages (events.html, leaderboards.html).
+// GET /api/events, /api/leaderboards and /api/pokenav: the website's live pages (events.html, leaderboards.html).
 // A Cloudflare Pages Function, like status.js: it asks the game server over TCP what the launcher
 // and the C-Gear show ({"t":"status"} for the events calendar, {"t":"tower_board"} for the Battle
 // Tower season, {"t":"ranked_board"} for the ranked ladders, {"t":"tourney_board"} for the newest
@@ -107,7 +107,22 @@ function events(s) {
     start: num(e.start), end: num(e.end), running: !!e.running, where: str(e.where, 200) }));
 }
 
+// where every wild Pokemon lives now (pokeplaces.js): { species: [[place, way, min, max, %, versions, seasons, after the game, event now]] }
+function places(p) {
+  if (!p || p.t !== 'pokenav_places' || !p.ok) return null;
+  const wild = {};
+  for (const [id, rows] of Object.entries(p.wild || {})) {
+    if (!/^\d{1,4}$/.test(id) || !Array.isArray(rows)) continue;
+    wild[id] = rows.slice(0, 80).map((r) => [str(r[0], 60), num(r[1]), num(r[2]), num(r[3]), num(r[4]), str(r[5], 2), str(r[6], 4), r[7] ? 1 : 0, r[8] ? 1 : 0]);
+  }
+  return wild;
+}
+
 const PAGES = {
+  pokenav: async () => {
+    const [p] = await ask([{ t: 'pokenav_places' }]);
+    return { up: true, at: num(p && p.at), wild: places(p) };
+  },
   events: async () => {
     const [s, t, r] = await ask([{ t: 'status' }, { t: 'tower_board' }, { t: 'ranked_board', limit: 1 }]);
     if (!s || s.t !== 'status') return { up: false };
