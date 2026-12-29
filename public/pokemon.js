@@ -6,7 +6,7 @@ C='#c9c6b0 #f08a78 #b5a8f5 #d18ad6 #e3c878 #cdb968 #b9c93c #a998d8 #bfc3d8 #ff9a
 W=['Grass or cave','Dark grass','Rustling grass','Surfing','Rippling water','Fishing','Fishing in ripples'],
 K=[['every Pokémon',()=>1],['in the wild',x=>x[3].some(r=>!r[7])],['wild after the game',x=>x[3].some(r=>r[7])],['other ways only',x=>!x[3].length]],
 $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`),low=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''),
-ART='https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/';
+ART='https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/versions/generation-v/black-white/';
 let D=[],kind=0,ver='';
 const link=i=>`<button class="go" data-go="${+i}">${esc(D[i-1][1])}</button>`;
 const row=r=>`<li><b>${esc(r[0])}</b><span class="lv">Level ${r[2]}${r[3]>r[2]?'–'+r[3]:''}</span><span class="pc">${r[4]}%</span><span>${W[r[1]]}</span>${r[5]==='B'?'<em class="bk">Black only</em>':r[5]==='W'?'<em class="wt">White only</em>':''}${r[6]?`<em>${esc(r[6])}</em>`:''}${r[7]?'<em class="post">After the game</em>':''}</li>`;
