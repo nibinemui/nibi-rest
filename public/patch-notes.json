@@ -1,5 +1,17 @@
 [
   {
+    "title": "V1.1p-010227 (Release)",
+    "date": "2 Jan 2027",
+    "notes": [
+      "New: Charms! On the C-Gear under Trade, Shops, Charms. Each costs 5,000 Castelia Coins, lasts 7 days and works for your whole account.",
+      "Shiny Charm: every shiny chance is twice as good, for wild Pokémon, Eggs and gifts.",
+      "Folklore Charm: rare wild legendaries appear twice as often.",
+      "Fertility Charm: your Eggs hatch twice as fast.",
+      "Victini learns V-create at level 50.",
+      "Mirror Herb: in the Day Care, Victini can now be taught Blue Flare, Bolt Strike, Fusion Flare, Fusion Bolt and Glaciate. Leave it there with a Pokémon that holds the herb and has the move in its first slot."
+    ]
+  },
+  {
     "title": "V1.1m-010127 (Release)",
     "date": "1 Jan 2027",
     "notes": [
